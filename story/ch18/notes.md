@@ -8,10 +8,11 @@
 ## Load
 
 - [Arc 0 handoff][arc0-handoff]
+- [Arc 1 overview][arc1-overview]
 - [Amber][amber-mc]
 - [Ditto][ditto-ref] / [Ditto identity][ditto-id]
 - [ch17 summary](../ch17/summary.md)
-- [Age/cohort][age-cohort] / [Pallet rivals][rival-roles]
+- [Licensing][licensing]
 
 Beats: [plan.md](plan.md). Do not recap the handoff in prose.
 
@@ -22,13 +23,14 @@ Beats: [plan.md](plan.md). Do not recap the handoff in prose.
 - Draft under revision; not canon. Graduation is off-page.
 - Four scenes: Oak's sendoff; goodbye round → Mega Stone → lab party; walk home with Delia and Ash; dawn departure. Beats live in [plan.md](plan.md).
 - Amber is alone at the ceremony. Reid and Nora are off-page, deferred to a later episode that uses them.
-- Ditto rides in its Pokeball for the ceremony. Amber presses the pedestal's button, the domes rise on the starter trio, and Oak registers Ditto's ball, returning it with her ID: "Here's Ditto. Officially. And your ID."
-- No Ditto object-copy. Scarf posture is not a transform.
+- Ditto rides in its Pokeball for the ceremony. After Oak's speech, brief banter, and Oak shushing Amber with a raised finger ("Let me finish."), Amber cracks a smile and presses the big red button to raise the domes on the starter trio (Cyndaquil, Eevee, Electrike). Oak runs through the trio as if she were picking one; Amber already knows they aren't for her, smiles, shakes her head, and hands over Ditto's ball ("Ditto"). Oak nods knowingly, registers Ditto on a machine, and returns her ID and ball with a mainline-game parody starter sendoff.
+- No Ditto object-copy. Scarf posture is not a transform. Post-timeskip Ditto mechanics: live copy plus a ~1--3 day / ~10-form memory buffer before forms jumble, with Fuji's old protocol list and ranch aces gone; Amber starts the journey still assuming game-Ditto rules and discovers the memory buffer on the road (no Arcanine reveal).
 - Delia's asymmetry stays warm and unresolved; first "Mom" is not required.
+- Oak's demeanor: tough, restrained "strong old man" --- warm and dry with Amber, never complaining. Oak gave Amber Fuji's Ditto years ago after deliberately hiding it from Lance so it would not be confiscated.
 
 ### Household Relationships
 
-- From Amber's side, Delia is an affectionate, friendlike cohabitant after four years together. Delia's affection is maternal, and she is comfortable being called "Delia." Their asymmetry is not a grievance, debt, or reconciliation task.
+- From Amber's side, Delia is an affectionate, friendlike cohabitant after four years together. Delia's affection is maternal --- she hugs Amber and calls her her daughter --- while Amber feels awkward returning "Mom" and answers "Thanks... Delia." Delia is comfortable with that; their asymmetry is neither grievance nor debt.
 - Ash is little-brother-like to Amber. She has helped him regain his energetic footing after Stephen's death; Chapter 18 need not explain a recovery process or imply that his present energy is false.
 
 ### Graduation and Journey Age (August 2026)
@@ -37,14 +39,14 @@ Beats: [plan.md](plan.md). Do not recap the handoff in prose.
 - Amber does not graduate or begin her journey early. Oak sponsors and prepares her, but does not grant an age exception.
 - Ash and Gary are one year younger, so they have one school year remaining.
 - Kyle visits Oak separately, specifically for Riolu. Kyle is not part of the Chapter 18 ceremony, and Riolu is not an available choice for these graduates.
-- Class rankings / valedictorian remain unset. A finals promise is allowed if it happens; it is not required.
+- Class rankings / valedictorian remain unset. Reid and Nora are off-page in Chapter 18 (deferred to a later episode, including comedy where Amber barely remembers them).
 
 ### Reid (conventional recurring rival)
 
 - Reid is Amber's fiery Pallet contemporary and the only newly introduced conventional recurring/tournament rival currently promised.
 - He has bright red hair.
-- He has a fiery personality: proud, theatrical, quick to react, openly competitive, and determined not to be left behind. Embarrassment becomes louder confidence; challenge excites him rather than making him withdraw.
-- He is off-page in Chapter 18 and deferred to the episode that uses him. His starter, later team, career, type focus, and exact tournament cadence remain unsettled.
+- He has a fiery personality: proud, theatrical, quick to react, openly competitive, and determined not to be left behind. Embarrassment becomes louder confidence; challenge excites him rather than making him withdraw. Do not code him as canon Red (Ash already occupies Pallet).
+- He is off-page in Chapter 18 and deferred to the episode that uses him. For now he leans Fire-type; his starter, later team, career, and exact tournament cadence remain unsettled.
 
 ### Nora (academic foil)
 
@@ -54,13 +56,11 @@ Beats: [plan.md](plan.md). Do not recap the handoff in prose.
 - She may recur, but the story does not promise her as a major battle rival, recurring tournament opponent, or tournament fixture.
 - She is off-page in Chapter 18 and deferred. Her starter, later team, trainer path, career, degree of recurrence, and tournament participation remain unsettled.
 
-### Post-Graduation Paths and Gym Prestige
+### Post-Graduation Paths
 
-- The dominant post-graduation trainer paths are an independent journey or attendance at a trainer school. Ordinary academic, vocational, and direct-work paths also exist.
-- Moving to a Gym for a residential training program is rarer and usually more prestigious than either common trainer path. Receiving a full Gym scholarship is an exceptional achievement and draws immediate peer attention.
-- Oak's personal sponsorship carries comparable or greater prestige and functions like a fully funded elite placement.
-- Students discuss destinations, acceptances, starters, moving, and whether supervised school challenges count as a real journey. They do not explain financing systems to one another for the reader's benefit.
-- **Journey** is the ordinary character-facing term for traveling independently to train and challenge Gyms. **Circuit** may describe the structure in planning documents but should not replace natural student speech.
+- The dominant post-graduation trainer paths are an independent journey or attendance at a trainer school (trainer school is the main gateway into Gym programs; Gyms recruit out of trainer school rather than running a rigid prestige ladder over independent trainers). Ordinary academic, vocational, and direct-work paths also exist.
+- Avoid framing one trainer path as inherently more prestigious than another --- standing depends on how well a trainer performs. Oak's personal sponsorship functions like a fully funded elite placement.
+- **Journey** is the ordinary character-facing term for traveling independently to train and challenge Gyms. **Circuit** may describe the structure in planning documents but should not replace natural speech.
 
 ### Lab Sendoff, Pokedex, and Mega Stone (September 2026)
 
@@ -98,13 +98,14 @@ Beats: [plan.md](plan.md). Do not recap the handoff in prose.
 
 ## KB References
 
-- [Trainer-start age and peer cohort][age-cohort]
-- [Pallet cohort rival roles][rival-roles]
+- [Arc 1 overview][arc1-overview]
+- [Trainer licensing][licensing]
+- [Professor Oak][oak]
 
 [arc0-handoff]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/planning/arcs/00-perfect-family/handoff.md
+[arc1-overview]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/planning/arcs/01-kanto-year-1/overview.md
 [amber-mc]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/reference/characters/humans/amber-mc.md
 [ditto-ref]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/reference/characters/pokemon/amber-team/ditto.md
 [ditto-id]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/planning/team-arcs/amber/ditto-identity.md
-[age-cohort]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/planning/decisions/age-cohort.md
 [licensing]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/reference/world/systems/trainers/licensing.md
-[rival-roles]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/planning/decisions/pallet-cohort-rival-roles.md
+[oak]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/reference/characters/humans/professor-oak.md

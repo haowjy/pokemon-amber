@@ -6,7 +6,7 @@ spoilers: true
 status: planning
 hidden: true
 created: 2026-05-17
-updated: 2026-08-20
+updated: 2026-12-22
 ---
 
 # Chapter 24 Plan: The Request / Cave Assault / Collapse
@@ -27,7 +27,7 @@ Reader effect: hope built carefully (the partial decoded ask, three trainers cho
 
 ## Settled Direction
 
-- Take stock, treat injuries, introductions: Amber and Alonso become people to each other, not just the rescue.
+- Take stock, treat injuries, introductions: Amber, Kyle, and Alonso become people to each other, not just crisis allies.
 - Teddiursa communicates through repeated gestures, direction, reactions, and pantomime. Amber patiently tests interpretations after wrong guesses. She does **not** literally understand Pokemon language, and the exchange does not establish that Rocket captured his mother. It establishes only an urgent need to follow the people who fled toward the cave and help Teddiursa.
 - Amber, Kyle, and Alonso accept that immediate request for help.
 - They approach the cave, beat the exterior guards, enter, and face competent operatives --- a clear step above the route handlers.
@@ -42,7 +42,7 @@ Reader effect: hope built carefully (the partial decoded ask, three trainers cho
 
 ### 1. Take Stock
 
-- Post-fight treatment, inventory, and introductions between Amber and Alonso.
+- Post-fight treatment, inventory, and introductions among Amber, Kyle, and Alonso.
 
 **Purpose:** Decompress after Ch. 23's action; establish Alonso's register (sincere, competent, broke, foreign) and let Amber size him up. Pacing breath before the escalation.
 
@@ -53,17 +53,17 @@ Reader effect: hope built carefully (the partial decoded ask, three trainers cho
 
 **Purpose:** Communication as labor. Amber's patience and wrong guesses keep Pokemon speech non-trivial --- understanding stays partial rather than granting a translation. This is where the promise to help becomes possible. The core conveyed content is "help me" as a concept, not English (see Provenance).
 
-### 3. Both Accept
+### 3. All Three Accept
 
 - Amber, Kyle, and Alonso each commit to the rescue.
 
-**Purpose:** The promise begins --- the debt that binds Teddiursa to Amber for the rest of the saga. Alonso's acceptance is instant and obvious to him; Amber's is chosen. Both registers matter.
+**Purpose:** The promise begins --- the debt that binds Teddiursa to Amber for the rest of the saga. Alonso's acceptance is instant and obvious to him; Amber's is chosen; Kyle commits directly alongside them.
 
 ### 4. Approach and Exterior Guards
 
-- The pair scouts the cave, defeats the perimeter guards, and gets inside.
+- The trio scouts the cave, defeats the perimeter guards, and gets inside.
 
-**Purpose:** Competence escalation and the first time Amber and Alonso fight together as a coordinated pair. Sets up the interior's jump in difficulty.
+**Purpose:** Competence escalation and the first time Amber, Kyle, and Alonso fight together as a coordinated group. Sets up the interior's jump in difficulty.
 
 ### 5. Interior: Competent Operatives, Captive Ursaring
 
@@ -76,7 +76,7 @@ Reader effect: hope built carefully (the partial decoded ask, three trainers cho
 ### 6. The Geometry of Loss
 
 - The cave's shape decides the outcome: main tunnel, a prepared Rocket escape route, and a deeper branch.
-- The operatives fall back through the escape route with Ursaring. Amber, Alonso, and the Pokemon are forced into the deeper branch.
+- The operatives fall back through the escape route with Ursaring. Amber, Kyle, Alonso, and the Pokemon are forced into the deeper branch.
 
 **Purpose:** The loss is structural --- Rocket planned its own withdrawal. The heroes don't lose a battle; they lose a race through terrain Rocket already mapped.
 
@@ -103,7 +103,6 @@ Reader effect: hope built carefully (the partial decoded ask, three trainers cho
 - No Mystery Dungeon reveal yet --- the cave is still explicable geology in this chapter; impossibility surfaces in Chapter 25.
 - Ursaring is not rescued and is not freed; she leaves in Rocket custody.
 - The promise must be explicit by the collapse, and unfulfilled at it.
-- Ditto's Arcanine-memory reveal remains saved for a later crisis.
 - Do not name Mew, ore, Mewtwonite, fossils, or evolution experiments.
 
 ## Unresolved Decisions

@@ -6,7 +6,7 @@ spoilers: true
 status: planning
 hidden: true
 created: 2026-04-08
-updated: 2026-08-14
+updated: 2026-12-22
 ---
 
 # Chapter 19 Plan: Route 1, Day 1 (Working Title)
@@ -43,7 +43,7 @@ The reading rhythm is:
 - A Pokeball can attempt a registration handshake with a conscious or sufficiently responsive Pokemon.
 - A Pokemon can resist the process and break out. A breakout may destroy the ball.
 - A fully fainted Pokemon cannot dematerialize, be newly captured, or be recalled until it recovers sufficiently.
-- Fainting does not permanently sever an existing bond. The dematerialization capacity returns with recovery.
+- Fainting breaks the active Pokeball connection --- after recovery, the Pokemon must be recaptured/relinked to restore recall. The emotional bond and legal registration remain intact.
 - Fainted Pokemon remain physically vulnerable. Amber will not abandon the Pidgey where it fell.
 
 ### Money and supply
@@ -413,5 +413,3 @@ The chapter succeeds if the reader enjoys Amber's first wild battle, the strange
 - Whether Pidgey accepts a berry, prepared Pokemon food, or both.
 - The precise behavior that makes this Caterpie individually appealing.
 - Chapter title and final image.
-
-Keep Teddiursa's first appearance at the opening of Chapter 20.

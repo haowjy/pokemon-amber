@@ -6,7 +6,7 @@ spoilers: true
 status: planning
 hidden: true
 created: 2026-08-20
-updated: 2026-08-20
+updated: 2026-12-22
 ---
 
 # Chapter 21 Plan: Kyle and Mew (Working Title)
@@ -25,7 +25,7 @@ Viridian:
 ## Working Sequence
 
 1. Amber and Caterpie continue along Route 1.
-2. Kyle is traveling north after visiting Oak to receive his likely second
+2. Kyle is traveling north after visiting Oak specifically for his second
    partner, Riolu. His established childhood partner is Mankey.
 3. An unusual disturbance leads Amber to Kyle, already confronting a few
    Rocket grunts.
@@ -60,5 +60,5 @@ Viridian:
 - Do not reveal Rocket's full command structure, search apparatus, or the
   Mystery Dungeon here.
 - Do not make Mew struggle to escape ordinary grunts.
-- Mankey is Kyle's established first partner. Riolu is the likely Oak-arranged
-  second partner, but its exact placement details remain open.
+- Mankey is Kyle's established first partner. Riolu is his Oak-arranged second
+  partner (confirmed), though exact placement details remain open.

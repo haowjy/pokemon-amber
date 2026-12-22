@@ -2,7 +2,7 @@
 description: Chapter 10 notes
 hidden: true
 status: draft
-updated: 2026-05-18
+updated: 2026-12-22
 ---
 
 # Chapter 10 - Notes
@@ -45,7 +45,10 @@ Based on Kaede from the manga "How I Became a Pokémon Card" ([Bulbapedia][bulba
 - Thought HP UP could "extend his life" (dangerously wrong)
 - Receives free treatment from Erika, allowed to keep Oddish for Hiro's care
 
+## Continuity Notes
 
+- **Fuji's alcohol thread:** Amber smells alcohol on Fuji's breath on the evening train home. Keep this understated as part of the Ch 6 -> Ch 11 -> Ch 13 relapse track (see [Ch 13 notes](../ch13/notes.md)).
+- **Clinic & Gym continuity:** Kayla's HP UP slip stays inferential rather than spelled out; Mary's suspension lift awaits formal board review; Hiro is temporarily stabilized by Oddish while Erika finishes her Gym battle, so waiting through the match holds.
 
 [bulbapedia-erika]: https://bulbapedia.bulbagarden.net/wiki/Erika
 [bulbapedia-celadon-gym]: https://bulbapedia.bulbagarden.net/wiki/Celadon_Gym

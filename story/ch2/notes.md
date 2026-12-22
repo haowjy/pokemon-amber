@@ -2,7 +2,7 @@
 description: Chapter 2 notes
 hidden: true
 status: draft
-updated: 2025-10-11
+updated: 2026-12-22
 --- 
 
 # Chapter 2 - Notes
@@ -40,7 +40,7 @@ Amber interprets this through a Pokémon fan lens: "It's shy like a real animal 
 - Dr. Fuji character page: [dr-fuji]
 - Hidden mechanics split across [mechanics-dir] and [aura-mechanics]
 
-[perfect-family-arc]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/arcs/1-the-perfect-family.md
-[dr-fuji]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/characters/dr-fuji.md
-[mechanics-dir]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/lore/mechanics/
-[aura-mechanics]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/lore/aura-mechanics.md
+[perfect-family-arc]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/planning/arcs/00-perfect-family/overview.md
+[dr-fuji]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/reference/characters/humans/dr-fuji.md
+[mechanics-dir]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/reference/world/systems/pokemon/index.md
+[aura-mechanics]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/reference/world/systems/aura.md

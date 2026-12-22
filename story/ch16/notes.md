@@ -2,7 +2,7 @@
 description: Chapter 16 notes
 hidden: true
 status: draft
-updated: 2026-09-15
+updated: 2026-12-22
 ---
 
 # Chapter 16 - Notes
@@ -47,6 +47,8 @@ containing Ditto-Dragonite in the yard. Their support and attacks interact.
 
 - Tauros's ram during Overheat dislodges half-Magmar from the first Earthquake's
   trap, leaving the final Earthquake a renewed immobilization.
+- **Facade mechanics:** Facade doubles in power when Tauros is afflicted with a
+  status condition (poison here), while the poison itself still harms Tauros.
 
 The author approved this revision on 2026-09-15.
 

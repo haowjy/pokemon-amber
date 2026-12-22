@@ -2,7 +2,7 @@
 description: Chapter 17 notes
 hidden: true
 status: draft
-updated: 2026-09-15
+updated: 2026-12-22
 ---
 
 # Chapter 17 - Notes
@@ -27,11 +27,16 @@ there rather than treating it as established canon that must be seeded here.
 
 ## Battle Account Continuity
 
-Oak remains conscious after Overheat in Chapter 16 and directs the final
-Earthquake, Giga Impact, and Psychic displacement of Fuji once the neighbors
-are clear. He then recalls Ditto and examines Magmar. His Chapter 17 account
-must not claim a blackout or an independently retaliating team. The earlier
-memory-loss dialogue was stale continuity, not intentional deception.
+- Oak remains conscious after Overheat in Chapter 16 and directs the final
+  Earthquake, Giga Impact, and Psychic displacement of Fuji once the neighbors
+  are clear. He then recalls Ditto and examines Magmar. His Chapter 17 account
+  must not claim a blackout or an independently retaliating team. The earlier
+  memory-loss dialogue was stale continuity, not intentional deception.
+- **Pallet Hospital staff:** Use ordinary human medical personnel (doctors and
+  nurses), not Nurse Joy, for human patients.
+- **Oak's demeanor:** Tough "strong old man" outside and inside --- e.g.,
+  playfully flexing his bandaged bicep with `"Grandpa's not that weak"` rather
+  than complaining.
 
 ## Seeded Beats (For Future Payoff)
 
@@ -51,5 +56,8 @@ He never found out what was on the other side. The story has no ending — that'
 **Future payoff:** Amber is the one who gets through and discovers Kitakami. She tells Oak what was there.
 
 ### Cross-Refs
-- wiki/characters/professor-oak.md — full Oak profile, team, timeline
-- future/arcs/arc-kitakami.md — Kitakami lore and Amber's discovery arc
+- [Professor Oak][oak-wiki] --- full Oak profile, team, timeline
+- [Ashura / Kitakami][ashura-wiki] --- Kitakami lore and Amber's discovery thread
+
+[oak-wiki]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/reference/characters/humans/professor-oak.md
+[ashura-wiki]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/planning/saga-threads/ashura.md

@@ -2,7 +2,7 @@
 description: Chapter 6 notes
 hidden: true
 status: draft
-updated: 2026-09-14
+updated: 2026-12-22
 ---
 
 # Chapter 6 - Notes
@@ -46,6 +46,12 @@ unremarked.
 
 Already in this chapter (published): Giovanni asks Fuji about creating another Mewtwo, "one more amenable to our goals." Fuji's internal reaction: "another chance at perfection. Another Amber, one who wouldn't tug at her dress or roll her eyes or hold her chopsticks wrong." This is the seed for the entire clone family project (Mewtwo #2, starter clones, new Ambertwo). See [Giovanni --- The Clone Family][clone-family].
 
+## Team Rocket Meeting & Augmentation Technologies
+
+- **Three separate technologies.** Keep Viridian's regulated X Attack, the lethal experimental strength-augmentation serum (created by Dr. Kihara, a placeholder name), and Sebastian's radio-wave forced-evolution research distinct. See [Pokemon Augmentation Technologies][augmentation].
+- **Meeting dynamics (settled for revision):** Dr. Zager is excited by dangerous research rather than dismissive, so Archer --- not Zager --- cuts off the scientists' squabbling. When Sebastian glances at Fuji and brings up the prototype serum, Fuji is caught off guard and surprised rather than casually brushing it off. (Note: the current prose line `"The forced evolution serum research was largely preserved"` conflates Kihara's destroyed strength serum with Sebastian's radio-wave forced-evolution line and needs alignment on the next prose pass.)
+
+[augmentation]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/reference/world/technology/pokemon-augmentation.md
 [clone-family]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/planning/saga-threads/mewtwo-ambertwo.md
 [domino-wiki]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/reference/characters/humans/domino.md
 [fuji-wiki]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/reference/characters/humans/dr-fuji.md

@@ -6,7 +6,7 @@ spoilers: true
 status: planning
 hidden: true
 created: 2026-08-20
-updated: 2026-08-20
+updated: 2026-12-22
 ---
 
 # Chapter 29 Plan: Heracross (Working Title)
@@ -23,8 +23,9 @@ crisis allies into companions who voluntarily take on problems together.
 
 ## Settled Heracross Direction
 
-- Heracross is confident enough to charge opponents stronger than it.
-- It is overpowered, gets back up, and charges again.
+- Heracross is eager, combative, and confident enough to charge opponents stronger than it.
+- It is physically weak relative to its species: it gets overpowered, gets back up, and charges again. Its flaw is stubbornness and self-measurement, never cowardice (distinct from Caterpie).
+- Its real talent --- ranged precision (*Bullet Seed*) --- is discovered afterward rather than on first sight.
 - Amber's eventual capture is a conventional conscious-battle capture rather
   than a Caterpie-style peaceful choice or Teddiursa-style custody promise.
 - Fighting offense makes Heracross relevant to the coming Pewter challenge,

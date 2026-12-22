@@ -6,7 +6,7 @@ spoilers: true
 status: planning
 hidden: true
 created: 2026-04-06
-updated: 2026-08-20
+updated: 2026-12-22
 ---
 
 # Chapter 23 Plan: Team Rocket Chase / Teddiursa / Alonso
@@ -127,7 +127,7 @@ Reader effect: the journey's safety illusion breaks. Amber wins the skirmish but
 - Do not show Pidgey waking or leaving. The empty spot later is the whole beat.
 - Keep the operation field-level. No lore machinery, no named Mew, no visible instruments monologue --- at most, environmental strangeness Amber can't parse.
 - Alonso's arrival must complete a real rescue, not a cliffhanger face-reveal.
-- Save Ditto's Arcanine-memory reveal for a later crisis; Ditto fights with practical known forms here.
+- Ditto fights with practical known forms here (no Arcanine-memory reveal; that beat was cut).
 
 ## Unresolved Decisions
 

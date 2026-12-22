@@ -2,7 +2,7 @@
 description: Chapter 3 notes
 hidden: true
 status: draft
-updated: 2025-10-11
+updated: 2026-12-22
 ---
 
 # Chapter 3 - Notes
@@ -39,9 +39,12 @@ updated: 2025-10-11
 - Leads into Chapter 4 where Ditto starts in this position
 
 ### Licensing/Rules
-- Amber doesn't know Pokémon licensing rules yet
-- Sees other trainers with Pokémon on belts/properly contained
+- Amber doesn't know Pokemon licensing rules yet
+- Sees other trainers with Pokemon on belts/properly contained
 - Scarf form works as unintentional camouflage
+
+### Backpack Provenance (Settled)
+- The backpack belonged to the original Amber (not a continuity mystery). Keep the prose wording pointing unambiguously to the original Amber's childhood rather than Amber's past life.
 
 ## Foreshadowing
 - Ditto's intelligence and initiative (choosing scarf form without prompting)

@@ -6,7 +6,7 @@ spoilers: true
 status: planning
 hidden: true
 created: 2026-06-07
-updated: 2026-09-19
+updated: 2026-12-22
 ---
 
 # Chapter 18 Plan: The Road Opens
@@ -38,13 +38,11 @@ Comeback after the four-year timeskip and the publication hiatus. Plant the road
 
 | Beat | Purpose |
 |---|---|
-| Empty lab; the pedestal with three domed balls and a button | The iconic trio, seen by one person. The image is the homage; the button is seeded. |
-| Oak's speech (modified intro text), broken by one description and one thought | Reader-facing game allusion. After the second movement, Oak finishes uninterrupted. |
-| "Press the button" and the domes rise | The homage pays off literally; the trio is revealed. |
-| The three starters named (Cyndaquil, Eevee, Electrike) | Worldbuilding: the lab receives visiting professors' partners. |
-| The license: one Pokemon without paperwork vs three with a license; Ditto's name already in the registration slot | **Show** the carry-limit lore through the beat, not a lecture. |
-| Oak asks for Ditto's ball, registers it, and returns it with the ID: "Here's Ditto. Officially. And your ID." | The ball passes through Oak's hands to become official; partner and credential arrive together. |
-| The gag: he offers a starter; the ball wobbles in her hand; she declines | Partner loyalty, deadpan. Oak's dry "the other professors didn't believe me." |
+| Empty lab (minor detail, not emphasized); the pedestal with three domed balls and a big red button | The iconic trio, seen by one person. Amber is excited to get her ID and officially become Ditto's trainer; save the four-year retrospective for Scene 2. |
+| Oak's speech (modified intro text; "world which you are about to enter" = adult world), broken once by the pedestal description and one thought ("Wasn't this the intro to Pokemon?") | Reader-facing game allusion. After that single interruption, Oak finishes the speech uninterrupted. |
+| Brief banter -> Oak raises a finger to shush her ("Let me finish.") -> pause -> "Press the button, and let your adventure begin." -> Amber cracks a smile and presses the big red button | Warm four-year rapport without slowing the homage. The domes rise and reveal the trio. |
+| Oak presents the three starters (Cyndaquil, Eevee, Electrike) as if Amber were picking one; Amber already knows they aren't for her and looks at Oak expectantly | Shows the lab receives new-to-Kanto starters as gifts from visiting professors while letting Amber's loyalty play silently. |
+| Amber smiles, shakes her head, and holds out Ditto's ball ("Ditto"); Oak nods knowingly, takes it, works a machine, and returns her ID and ball with a mainline-game parody starter sendoff | Registers Ditto officially alongside her Trainer ID (carry-limit lore shown briefly, not lectured) and turns the classic starter-handoff formula into deadpan comedy. |
 | Oak's half-second-too-long look | The Sam/4Ever undercurrent. Never explained. |
 | "Go say goodbye before it's a formality" | Hands off to Scene 2. Does not reveal the party. |
 
@@ -54,7 +52,7 @@ Comeback after the four-year timeskip and the publication hiatus. Plant the road
 
 | Beat | Purpose |
 |---|---|
-| Amber walks the ranch and lab, greeting and releasing Pokemon, watching them play | Belonging shown through routine and specific animals, not summary. She worked here; this is hers. |
+| Amber walks the ranch and lab, greeting and releasing Pokemon, watching them play (her four years here were helping out, caring for Pokemon, and recording interactions) | Belonging shown through routine and specific animals rather than summary. Four-year nostalgia lands here. Established ranch fixtures (Dragonite with Nidoran, Tauros with Pidgey, Nidorino eye drops, labeled Pokeball wall) are available as texture. |
 | The unfamiliar quiet / everyone already off work | Plants the party without announcing it. |
 | Oak's bench; the unlabeled stone under its dome | The **one** distant-lore hook: Amber recognizes a Mega Stone, cannot identify its species, cannot ask without exposing what she knows. |
 | The package box beside the dome | Amber reads the sender: Professor Rowan, and possibly a second Hoenn name (Steven Stone, pending). Concrete provenance without Oak explaining it. |
@@ -95,9 +93,8 @@ Comeback after the four-year timeskip and the publication hiatus. Plant the road
 
 ## Mechanics and lore
 
-- **Carry limit.** No license = one companion, no paperwork (the household default). Trainer License = three. Badges expand further. The chapter shows this once, through Oak registering Ditto and offering the third slot.
-- **No automatic adult registration.** There is no "at 18 you register three" rule; the license is the first team-building threshold and the only path shown.
-- **Starters as a lab fact.** The trio on the pedestal are this year's cohort partners. Cyndaquil (Johto) and Electrike (Hoenn) are imports from visiting professors; Eevee is Kanto-native. Amber declines. Their later owners are open.
+- **Carry limit.** No license = one companion, no paperwork (the household default). Trainer License = three. Badges expand further. The chapter shows this once, through Oak registering Ditto and presenting the starter choice. (Whether turning 18 grants automatic three-Pokemon registration without a Trainer License remains open; do not state a hard rule either way in prose.)
+- **Starters as a lab fact.** The trio on the pedestal are this year's cohort partners. Cyndaquil (Johto) and Electrike (Hoenn) are new to Kanto, gifts from visiting Johto and Hoenn professors; Eevee is Kanto-native. Amber declines. Their later owners are open.
 - **Pokedex prototype.** Shows image scan, approximate level, estimated height, estimated weight, and type. It does **not** have the species name. Oak's "the identification problem remains" line fits.
 - **"Level" is literal.** The device reads a Pokemon's approximate level, calculated from its (type) energy, per the anime's first-season usage: an estimate of power from type-energy readings, not a mystical number.
 - **Descriptions.** Next year's iteration adds the name plus descriptions drawn from historical folklore accounts. Thin official records are why the entries read strangely. Amber's Scene 2 request is what puts descriptions on Oak's list.
@@ -109,7 +106,7 @@ Comeback after the four-year timeskip and the publication hiatus. Plant the road
 
 - Amber is a loner. No classmates or peers on-page. Reid and Nora are deferred to a later episode that uses them, including any "Amber doesn't remember them" comedy.
 - No Ditto object-copy. Scarf posture is not a transform.
-- Oak is warm, dry, and restrained. His trust is demonstrated through gifts and access, not a speech about standards.
+- Oak is a tough, restrained "strong old man" --- warm and dry with Amber, never complaining. His trust shows through gifts and access, not speeches about standards.
 - No trauma-resolution, no guilt confession, no orphanage/legal-limbo plot.
 - Delia's affection is maternal; Amber's response is honest, not corrective.
 
@@ -118,6 +115,7 @@ Comeback after the four-year timeskip and the publication hiatus. Plant the road
 1. **Steven Stone.** Is he a second sender on the package, or is Rowan alone?
 2. **Goal statement.** Scene 3 or Scene 4, or cut. Author will decide while drafting.
 3. **Starter owners.** Cyndaquil, Eevee, and Electrike's later trainers remain open.
+4. **Automatic adult carry limit.** Whether turning 18 automatically permits registering up to three Pokemon without a Trainer License remains open.
 
 ## KB updates pending
 

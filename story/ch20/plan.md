@@ -6,7 +6,7 @@ spoilers: true
 status: planning
 hidden: true
 created: 2026-04-06
-updated: 2026-08-15
+updated: 2026-12-22
 ---
 
 # Chapter 20 Plan: Caterpie
@@ -21,7 +21,7 @@ updated: 2026-08-15
 
 Make Caterpie an individual rather than a capture-support tool. Establish why it fears direct fighting, how precise silk let it survive without fighting, and how Amber and Ditto open a form of movement and training Caterpie had never imagined.
 
-The chapter also demonstrates Ditto's practical battle flexibility and transformation speed through two attacks by a new wild Pidgey. Caterpie helps during the second attack, allowing Amber to catch Pidgey while it remains conscious. This Pidgey is not the one Amber chased in Chapter 19. Teddiursa's story begins at the top of Chapter 21.
+The chapter also demonstrates Ditto's practical battle flexibility and rapid multi-form transformation speed through two attacks by a new wild Pidgey. Caterpie helps during the second attack, allowing Amber to catch Pidgey while it remains conscious. This Pidgey is not the one Amber chased in Chapter 19.
 
 The movement is:
 
@@ -34,7 +34,8 @@ The movement is:
 Caterpie is a genuine coward, not a braggart pretending to be strong.
 
 - Its fear is reasonable: it is small, physically weak, and accustomed to losing direct contests.
-- It does not scream or perform cowardice for attention. It freezes, hides, retreats, avoids eye contact, and searches for escape routes.
+- Its cowardice is anime-expressive (loosely in the vein of Usopp, except Caterpie never pretends to be strong at all). It freezes, hides, retreats, avoids eye contact, and searches for escape routes without turning into a repetitive screaming gag.
+- Initial moves: *String Shot* and *Tackle* only (explicitly not *Bug Bite*).
 - It survives through patience, stealth, precise *String Shot*, and willingness to take food when stronger Pokemon are absent.
 - It is honest about fear once Amber understands the refusal.
 - Courage will mean acting while afraid, not ceasing to feel fear.
@@ -104,8 +105,8 @@ Treat the exchange sincerely and playfully. Amber is welcoming Caterpie, not moc
 ### Beat 2: What moves do you know?
 
 - Amber crouches and asks Caterpie what moves it knows.
-- Caterpie understands the request and proudly demonstrates *String Shot*.
-- Amber tilts her head and asks about *Tackle*.
+- Caterpie understands spoken human intent (without answering in English) and proudly demonstrates *String Shot*.
+- Amber tilts her head and asks about *Tackle* (Caterpie knows *String Shot* and *Tackle* only, not *Bug Bite*).
 - Caterpie shrinks back instead of demonstrating it.
 
 **Purpose:** Contrast the ability Caterpie owns with the conventional attack it fears.
@@ -250,7 +251,7 @@ The location and opponent for the Metapod evolution remain open. Do not place it
 - Not an instant cure for fear.
 - Not a complete training montage.
 - Not Caterpie's evolution payoff.
-- Not the Teddiursa encounter, explanation, or missing-Ursaring promise; those belong to Chapter 21.
+- Not later Route 1/Route 2 plotlines (keep this chapter self-contained).
 
 ---
 
@@ -259,6 +260,5 @@ The location and opponent for the Metapod evolution remain open. Do not place it
 - Exact visual and sensory language of Caterpie's limited POV.
 - Whether one old peer was actively cruel or merely stronger and more competitive from Caterpie's perspective.
 - Exact kaomoji used for the POV transition.
-- How Ditto catches or cushions Caterpie after the failed second swing.
 - Exact form and location of the later Bug Catcher reunion with an evolved former peer.
 - Exact future scene in which Caterpie evolves into Metapod while protecting the party.

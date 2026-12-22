@@ -6,7 +6,7 @@ spoilers: true
 status: planning
 hidden: true
 created: 2026-08-20
-updated: 2026-08-20
+updated: 2026-12-22
 ---
 
 # Chapter 28 Plan: Prepared Dungeon Entry (Working Title)
@@ -51,5 +51,5 @@ choose the danger this time.
 - This is a chosen expedition, not another accidental collapse.
 - Do not treat regulated Dungeons as safe or fully mapped.
 - Do not call Heracross a Grass Pokemon.
-- Do not assume Amber already has a first badge or a fourth custody slot.
+- Amber already holds Giovanni's standard Viridian badge and a four-Pokemon active-custody allowance (Ditto, Caterpie, and Teddiursa leave one working slot open).
 

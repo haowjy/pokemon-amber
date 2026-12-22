@@ -9,7 +9,7 @@ title: "Chapter 1 Notes"
 description: "Author intent, sequences, canon references, and headcanon for Chapter 1."
 status: draft
 created: 2025-09-21
-updated: 2026-08-08
+updated: 2026-12-22
 ---
 
 # Chapter 1 - Notes
@@ -59,6 +59,7 @@ updated: 2026-08-08
 - Pacing: the compressed opening moves from one remembered fragment directly into the laboratory emergency.
 - Style: standardized em dashes as `---`; consistent ASCII ellipses `...`.
 - Risks: keep pronoun/identity clarity as story progresses; preserve POV-knowledge boundaries when naming.
+- Title: decided to replace `"Truck-kun Strikes Again"` --- the parody title no longer fits the compressed opening --- but no replacement has been chosen, and the published chapter still carries the old title.
 
 ## References
 - [Amber (anime) — Bulbapedia][amber-anime]

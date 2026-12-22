@@ -2,7 +2,7 @@
 description: Chapter 13 notes
 hidden: true
 status: draft
-updated: 2026-07-28
+updated: 2026-12-22
 ---
 
 # Chapter 13 - Notes
@@ -24,7 +24,7 @@ This is not "hardwired moral resistance." It's a gradual collapse: each command 
 
 By ch15-16, with Amber present, it refuses entirely from the start. That escalation is the arc.
 
-See: `wiki/characters/ditto.md`
+See [Ditto][ditto-wiki].
 
 ## Fuji's Alcohol and the Wine Bottle
 
@@ -47,8 +47,8 @@ Where the bottle is, each time it appears:
 | Ch 6 | Declines wine or whiskey, takes water. Sees Domino's photos. *"Actually, pour me some whiskey."* Half a glass, a cough, *"Been a while."* Spills it into the untouched water. |
 | Ch 10 | Amber smells it on his breath on the evening train. |
 | Ch 11 | Two stops. Roses from a florist, announced. Wine six blocks later, silent. Both go into Delia's garden and both leave with him. Still sealed. |
-| Ch 13 | *Most of the way down* → one drink shown → *empty for an hour* → goes over in the leaves as he stands to kill Stephen. |
-| Ch 14 | No alcohol. He plans *"some of the best wine"* at the end of Ch 13 and it never appears. *Maybe* is doing the work; leave it. |
+| Ch 13 | *Most of the way down* -> one drink shown -> *"The bottle beside his shoe was empty now."* (no duration count) -> goes over in the leaves as he stands to kill Stephen. |
+| Ch 14 | Fresh bottle of wine held at his side alongside the dahlias and white suit (off-page purchase omitted). |
 
 The Ch 11 → Ch 13 break covers a night and a morning and needs nothing written into it. The bottle's state reports the drinking. The absent roses and the dahlia shopping list report the flowers.
 
@@ -74,44 +74,21 @@ assortment as her favorite. Do not clean that up.
 
 The chapter title is his self-image, and the alcohol is what lets him hold the gap between "I just need him to understand" and what he actually does. A sober Fuji might have had the conversation he rehearsed. This one drank the wine he bought for his wife and killed the man she chose instead.
 
-### Revision Brief
+### Preservation Notes (Wine Bottle in the Log Scene)
 
-**Insert location:** The opening log scene (lines 11-39). The wine bottle weaves into what's already there --- Fuji on the log with the manila folder, the surveillance photos, the rehearsed lines. The bottle is a new prop in an existing scene.
+The wine bottle is already woven into the published log scene (`chapter13.md`). Preserve these constraints on any future edit:
 
-**POV:** Fuji (3rd person limited), same as Ch 6. Treat the wine bottle the way the folder and photos are already treated: physical detail that reveals psychology.
+- **Furniture, not spectacle:** The bottle enters beside Fuji on the log with the manila folder and surveillance photos, is drunk in passing between defacing photos, reads simply as *"The bottle beside his shoe was empty now."* (drop time-duration tags like *"empty for an hour"*), and tips over in the leaves when Stephen arrives.
+- **No commentary or relapse labels:** Nobody comments on his drinking, and Fuji never thinks about being sober, quitting, falling off, or Delia-and-the-wine. Show the impairment through action and sharper pacing, never narration labeling him drunk.
+- **Call it *wine*:** Keep the word *wine* so a reader connects the bottle directly back to Ch 11.
 
-Currently the scene opens:
-
-> A winding path cut through the trees on Pallet Town's outskirts. Dr. Fuji fidgeted on a fallen log, where he'd spent the afternoon, a manila folder gripped tightly in his lap.
-
-The wine bottle enters here, beside him on the log or at his feet, mostly empty. Put it in the first paragraph and treat it as furniture, the way the folder already is.
-
-**Key beats to revise or add:**
-
-1. **Opening image (line 11):** Add the bottle to Fuji's tableau on the log. Folder in his lap, bottle beside him (or between his feet). Establish it as part of the scene's furniture.
-
-2. **The photo-ripping sequence (lines 17-24):** The bottle can punctuate the escalation. Between bouts of defacing photos, he drinks. The pen in one hand, the bottle in the other. The muttering gets looser as the wine disappears.
-
-3. **The wait for Stephen (lines 27-38):** The bottle should be empty or nearly so by now. When he checks his watch and notes Stephen's routine, let the narration register his state in physical specifics --- a word choice a little too sharp, hands steady enough but not quite right.
-
-4. **The confrontation (lines 39+):** When Stephen arrives the bottle stays on the log. Fuji leaves it there, along with the photo confetti.
-
-**Constraints:**
-- The bottle is never the focus. Mention it in passing, never linger on it.
-- Nobody comments on his drinking, and he never reads as drunk. See the margin described above --- impairment shows only in what he does, never in how the prose labels him.
-- Call the wine *wine*, not "alcohol" or "a bottle." A reader who remembers Ch 11 has to be able to connect them.
-- Don't have Fuji think about Delia-and-the-wine. Show the same bottle in a different context and let the reader do it.
-- **No relapse language.** He never thinks about being sober, having quit, falling off, or how long it's been. The twelve years are structure for the writer; the reader only ever sees a man who declined a drink in Ch 6 and is drinking alone by Ch 13.
-- The existing photo-ripping and muttering remain. The wine is additive, not replacing.
-
-### Already Published: The Second Reunion (line 113)
+### The Second Reunion (Line 113)
 
 After the murder, Fuji drives past Delia's house and plans his return: *"First, he needed better clothes. Maybe some of the best wine. And dahlias... Do things right this time. Do things right again."*
 
-That **"again"** has no referent in the text right now. The Ch 11 revision supplies one --- he staged this same reunion once already, with roses and a bottle of wine, and got thrown off the property. Roses, not dahlias: he diagnoses the failure as execution rather than premise, so the second attempt corrects the flower, the clothes, and the wine. Now he's doing it a second time with Stephen's ash on his sleeve.
+The Ch 11 stops supply the referent for **"again"** --- he already staged a reunion with roses and a bottle of wine and was thrown off the property. He blames presentation rather than premise, so he replaces roses with dahlias, upgrades his clothes, and buys another bottle of wine (held at his side in [Ch 14](../ch14/notes.md)). Leave line 113 intact.
 
-Leave line 113 alone. It works as written and was only ever missing its first term. He plans to buy *more* wine, which tracks, since the first bottle is empty on the log behind him.
+**Connects to:** [Ch 11 wine purchase](../ch11/notes.md), [Ch 6 Domino drink](../ch6/notes.md), [Ch 14 reunion tableau](../ch14/notes.md), [Dr. Fuji backstory][fuji-wiki]
 
-**Connects to:** [Ch 11 wine purchase](../ch11/notes.md), [Ch 6 Domino drink](../ch6/notes.md), [Dr. Fuji backstory][fuji-wiki]
-
-[fuji-wiki]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/characters/dr-fuji.md
+[ditto-wiki]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/reference/characters/pokemon/amber-team/ditto.md
+[fuji-wiki]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/reference/characters/humans/dr-fuji.md
