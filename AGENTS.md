@@ -3,11 +3,24 @@
 A fanfiction about an isekai'd adult consciousness inhabiting Dr. Fuji's clone,
 Amber. Grittier and more realistic than canon; draws on the anime, games and manga.
 
-Chapter prose lives in `story/chX/`; read [story/AGENTS.md](story/AGENTS.md) before
-working there: which file to edit, how to compile, what to load. The KB (wiki,
+Chapters live in `story/`, one file each; read [story/AGENTS.md](story/AGENTS.md) before
+working there: where notes and summaries are, how comments work, what to load. The KB (wiki,
 `styles/`, craft `issues/`, `research/`) is outside the repo: find it with
 `meridian context kb` (`$MERIDIAN_CONTEXT_KB_DIR`), never a repo-local `wiki/` or
 `.meridian/kb`. KB pages are kebab-case (`amber-mc.md`).
+
+## Working in Meridian Flow
+
+**The real story is in the Meridian Flow Space "Pokemon: Ambertwo" (`pokemon-ambertwo`).**
+The chapters here and the KB outside this repo are copies, last matched on 2026-12-28.
+Read and edit the story and its notes in Flow, through the Meridian Flow MCP server. Change
+the copies only to bring them up to date from Flow; nothing syncs the two yet. Flow's
+`bash` works on the Space's files, which your own shell can't see.
+
+Start agents with `meridian spawn`, never Flow's `spawn` tool. Each agent opens the
+Space itself, so put the Space name and the paths it needs in its brief. One without a
+working Flow connection can't see the Space: run it on a Claude model with `-m`, or save
+the pages it needs to files and pass those.
 
 ## Writing style
 
@@ -17,7 +30,7 @@ as a pattern.
 
 **Purposeful prose.** Every word, line, action and paragraph serves the narrative,
 tone, character, chapter or current beat; cut anything without a specific purpose.
-Record useful line-level reasoning in HTML comments in `chapterX.annotated.md`.
+Record useful line-level reasoning in HTML comments in the chapter.
 
 **Humor** is deadpan: describe ridiculous situations in the same serious,
 matter-of-fact voice as everything else and let the incongruity carry it. Never

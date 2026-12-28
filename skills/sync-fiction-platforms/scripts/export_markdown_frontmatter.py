@@ -13,6 +13,7 @@ from pathlib import Path
 
 
 FRONTMATTER = re.compile(r"^---\n(.*?)\n---\n", re.S)
+COMMENT = re.compile(r"<!--.*?-->", re.S)
 INLINE_ESCAPABLE = re.compile(r"\\([\\`*{}\[\]()#+\-.!_~])")
 
 
@@ -50,7 +51,9 @@ def convert(path: Path, chapter: str, frontmatter: re.Match[str] | None = None) 
 
     canonical_title = parse_title(frontmatter.group(1), path)
     short_title = re.sub(r"^\[Chapter\s+\d+(?:\.\d+)?\]\s*", "", canonical_title)
-    body = raw[frontmatter.end() :].lstrip()
+    body = COMMENT.sub("", raw[frontmatter.end() :]).lstrip()
+    if "<!--" in body or "-->" in body:
+        raise ValueError(f"Unclosed comment in {path}")
     body = re.sub(r"^#\s+.*?\n+", "", body, count=1)
 
     blocks: list[str] = []
@@ -103,7 +106,7 @@ def convert(path: Path, chapter: str, frontmatter: re.Match[str] | None = None) 
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--story-dir", type=Path, default=Path("story"))
-    parser.add_argument("--pattern", default="**/chapter*.md")
+    parser.add_argument("--pattern", default="[0-9]*.md")
     parser.add_argument("--output", type=Path, default=Path("/tmp/fiction-publish.json"))
     parser.add_argument("--through", type=Decimal)
     parser.add_argument("--integer-only", action="store_true")

@@ -1,47 +1,21 @@
-# story/AGENTS.md
+# Working on the chapters
 
-Agent guidance for working with story files.
+**These files are a copy. Edit the chapters in Meridian Flow** ([how](../AGENTS.md#working-in-meridian-flow)).
 
-## Structure
+Each chapter is one file, `NN-title.md`, with its comments inside. What supports it sits beside it:
 
-One folder per chapter. Folders are named `chX` (e.g., `ch10`).
+- `.context/NN-summary.md`: what happened. Start here instead of rereading old chapters.
+- `.context/NN-notes.md`: craft notes, research, decisions, and links to the story notes each scene needs.
+- `.context/NN-plan.md`: the plan. Chapters 19 to 29 have only this so far.
+- `.comments/`: margin comments waiting for an answer.
+- [CHANGELOG.md](CHANGELOG.md): changes readers of the published chapters would notice.
 
-```
-story/ch10/
-  chapter10.annotated.md ← editable source with craft comments, when used
-  chapter10.md           ← generated commentless prose for reading/publishing
-  summary.md      ← what happened (load this for context before writing)
-  notes.md        ← author craft notes, research, decisions
-  plan.md         ← planning / what to write next (unwritten chapters)
-```
+"Story notes" below means the KB, which root `AGENTS.md` says how to find.
 
-Not every folder has every file. Chapters using line-level annotation have both `chapterX.annotated.md` and its compiled `chapterX.md`; older chapters may have only `chapterX.md` until they enter this workflow.
+## Before drafting or critiquing
 
-No underscore prefix. No numbering in non-prose filenames. The folder name carries the chapter number.
-
-## The Iceberg
-
-Three layers, each serving a different job:
-
-1. **Chapter prose** (`chapterX.annotated.md` source; compiled `chapterX.md`) — tip of the iceberg. The compiled prose stands alone. The reader never needs the wiki.
-2. **Chapter notes** (`notes.md`) — the bridge. Links out to wiki pages that support each scene. Explains *what matters for this chapter* without duplicating wiki content. When you sit down to draft, the notes tell you which wiki pages to load and why they matter here.
-3. **Wiki** (`$MERIDIAN_CONTEXT_KB_DIR/wiki/`) — the full iceberg beneath. Canon worldbuilding, systems, characters, lore. Source of truth. Notes link into it; prose never references it.
-
-Notes should link to specific wiki pages using [GitHub URLs][kb-base] (per root `AGENTS.md` link guidance). Group links by scene or topic so the relevant worldbuilding is findable at drafting time.
-
-[kb-base]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/
-
-## Loading Context
-
-When drafting or critiquing a chapter, load in this order:
-
-1. **Chapter notes** — `story/ch{N}/notes.md` (links to relevant wiki pages, author decisions, scene-specific context)
-2. **Style files** — `$MERIDIAN_CONTEXT_KB_DIR/styles/` (voice, tone, scene type)
-3. **Recent summaries** — `story/ch{N-2}/summary.md` through `story/ch{N}/summary.md` (last 2–3 chapters)
-4. **Current plan** — `story/ch{N}/plan.md` if drafting a new chapter
-5. **Wiki pages** — follow links from the notes; load character/lore pages as needed
-
-Do not load all summaries at once — load only the ones adjacent to the chapter being worked on.
+Load the chapter's notes, its plan if it's unwritten, the last two or three summaries, the
+[style guides][styles] for the scene, and the story notes its notes link to. Don't load every summary.
 
 ## Point of View
 
@@ -54,44 +28,20 @@ Exceptions (3rd person):
 
 When drafting, confirm the POV for the chapter from the plan or notes before writing.
 
-## Annotated Prose and Compilation
+## Comments
 
-When `chapterX.annotated.md` exists, it is the **only editable prose source**. Never revise its generated `chapterX.md` directly.
+Comments (`<!-- ... -->`) say why a passage is the way it is, so a later edit doesn't break it.
 
-Place reasoning in a standalone comment block after the paragraph or dialogue unit it supports. The `<!--` opener must begin on its own line; never append it to prose:
+- Write one for a choice worth protecting. Explain what it does; don't retell the prose. If a line has no
+  reason to be there, revise or cut it.
+- Start `<!--` on its own line, above the beat it explains. Many older comments sit below theirs.
+- When you change the prose, change or delete its comment.
+- Keep secrets and later twists in `.context/`, not in comments.
 
-```md
-Oak studied him with a grin. "Being Champion isn't easy, is it?"
-
-<!--
-Establishes shared experience while letting Oak test how Lance is carrying the office.
--->
-```
-
-Annotation rules:
-
-- Explain function; do not merely paraphrase the prose.
-- Annotate decisions worth preserving, not every self-evident sentence. If a line has no defensible purpose, revise or delete it instead of inventing a justification.
-- Update or delete an annotation whenever its prose changes.
-- Keep comments out of `chapterX.md`; the compiler removes every HTML comment.
-
-Compile one or more annotated chapters with:
+Comments never reach readers. For a clean copy, or to give a test reader a chapter:
 
 ```sh
-python3 scripts/compile_chapter.py story/ch17.5/chapter17.5.annotated.md
-```
-
-Use `--check` to verify that generated prose is current without rewriting it:
-
-```sh
-python3 scripts/compile_chapter.py --check story/ch17.5/chapter17.5.annotated.md
-```
-
-Compile or check every annotated chapter at once:
-
-```sh
-python3 scripts/compile_chapter.py --all
-python3 scripts/compile_chapter.py --all --check
+python3 .mars/skills/iceberg-theory/resources/clean_read.py story/17-the-eye-of-the-storm.md
 ```
 
 ## Prose Conventions
@@ -103,15 +53,10 @@ See root `AGENTS.md` for full style rules. Key points:
 - Quotes: plain ASCII `"` and `'`
 - `Pokeball`, `Pokedex`, `Potion`, `Pokemon` (no accents)
 
-## Revision Workflow
+## Revising
 
-- For requested prose revisions, edit `chapterX.annotated.md` when it exists, compile `chapterX.md`, and leave both uncommitted for author review. If no annotated source exists, edit `chapterX.md` directly until that chapter is migrated.
-- Record important line-level reasoning in the annotated source while revising. Report what changed and any unresolved concern to the author; do not duplicate every annotation in chat unless asked. Commit only with explicit author approval.
-- Update `CHANGELOG.md` with substantive published-prose revisions. Record the resulting reader-visible change, not the editing process; omit routine metadata, notes, formatting, and typo fixes.
+- Leave revisions uncommitted for the author to review. Commit only when the author says so.
+- Say what changed and what still worries you; don't repeat every comment in chat.
+- Add prose changes a reader would notice to `CHANGELOG.md`. Leave out metadata, notes, formatting and typos.
 
-## Linking to Story Files
-
-From KB: `[ch10]` (see the KB's `AGENTS.md`)
-From agent prompt: `story/ch10/summary.md`
-
-For links to references outside this repo (especially KB files resolved via `$MERIDIAN_CONTEXT_KB_DIR`), follow root `AGENTS.md` link guidance: do not use local filesystem path links; use GitHub URLs (reference-style links preferred).
+[styles]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/styles/index.md

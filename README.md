@@ -23,7 +23,7 @@ This repository is an experiment in **AI-assisted creative writing**. The story 
 - Style guidelines and voice consistency
 - Story structure and pacing feedback
 
-Meridian skills help the AI understand the story's voice, tone, and conventions. The durable knowledge base is resolved through `meridian context kb` / `$MERIDIAN_CONTEXT_KB_DIR`, not a repo-local `wiki/` directory.
+Meridian skills help the AI understand the story's voice, tone, and conventions.
 
 **Goal:** Explore how AI can augment creative writing without replacing the human author's vision and decision-making.
 
@@ -34,29 +34,15 @@ Meridian skills help the AI understand the story's voice, tone, and conventions.
 ## Repository Structure
 
 ```
-pokemon-amber/
-├── story/           # Chapter files (markdown)
-│   ├── chapter1/
-│   │   ├── 1chapter.md      # Published chapter
-│   │   ├── _1notes.md       # Author notes (hidden)
-│   │   └── _1summary.md     # Chapter summary
-│   └── ...
-# Durable KB lives outside the repo at $MERIDIAN_CONTEXT_KB_DIR
-# (resolved with `meridian context kb`)
-│   └── pok-locations/       # Location details
-└── .agents/skills/  # Writing style guides & conventions (Meridian skills)
+story/
+├── 01-truck-kun-strikes-again.md   # one file per chapter, author comments included
+├── ...
+├── .context/                       # each chapter's summary, notes and plan (spoilers)
+└── CHANGELOG.md                    # changes to published chapters
+skills/                             # publishing to fiction sites
 ```
 
-### File Naming Conventions
-
-- **Official content:** No leading underscore (e.g., `chapter1.md`, `amber-mc.md`)
-- **Author notes/drafts:** Leading underscore. Chapter-local files are numbered to match the folder:
-  - `_Xnotes.md`, `_Xsummary.md` (e.g., `_10notes.md`, `_10summary.md`)
-  - Rationale: improves clarity and sorting when many chapter folders are open.
-  
-- **Chapter files:** Inside each `story/chapterX/` folder, the chapter file is named `Xchapter.md` (e.g., `story/chapter5/5chapter.md`).
-
-All authoring files include YAML front matter with metadata (title, status, dates, etc.).
+Comments in a chapter (`<!-- ... -->`) are the author's working notes and are removed before publishing. World and character notes are kept in a [separate knowledge base](https://github.com/haowjy/writing-kb/tree/main/pokemon-amber/kb), which is full of spoilers.
 
 ---
 
