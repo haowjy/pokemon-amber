@@ -98,12 +98,12 @@ remote = "git@github.com:haowjy/writing-kb.git"
 path = "pokemon-amber/work"
 archive = "pokemon-amber/archive/work"
 
-[[hooks]]
-builtin = "git-autosync"
-remote = "git@github.com:haowjy/writing-kb.git"
-
 # -- Workspace root examples -------------------------------------------------
 # Named workspace entries live in meridian.toml / meridian.local.toml.
 
 # [workspace.docs]
 # path = "./docs"
+
+# managed by meridian — do not edit
+[project]
+id = "ochre-pool-dam"

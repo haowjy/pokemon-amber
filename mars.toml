@@ -8,8 +8,5 @@ url = "https://github.com/haowjy/meridian-prompter"
 url = "https://github.com/haowjy/writing-sync"
 
 [settings]
-targets = [
-    ".codex",
-    ".opencode",
-]
+targets = [".codex", ".opencode", ".claude", ".pi"]
 models_cache_ttl_hours = 24
