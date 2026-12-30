@@ -14,7 +14,7 @@ For [Chapter 16](../16-dr-fuji-v-professor-oak.md)
 Chapter 16 uses a panoramic register, not Amber's restricted viewpoint. It can
 follow both fronts and briefly enter Fuji's memory or Oak's thought without
 turning the whole chapter into either man's close-third narration. See
-[battle style][battle-style] and [Oak's scene presence][oak-style].
+[battle style](../../kb/styles/scene-battle.md) and [Oak's scene presence](../../kb/styles/char-oak.md).
 
 The battle starts with extracting the children and preventing pursuit, then
 becomes a struggle to buy time while the neighborhood evacuates. The standoff
@@ -50,6 +50,3 @@ containing Ditto-Dragonite in the yard. Their support and attacks interact.
   status condition (poison here), while the poison itself still harms Tauros.
 
 The author approved this revision on 2026-09-15.
-
-[battle-style]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/styles/scene-battle.md
-[oak-style]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/styles/char-oak.md

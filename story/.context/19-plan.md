@@ -43,7 +43,7 @@ The reading rhythm is:
 - A Pokeball can attempt a registration handshake with a conscious or sufficiently responsive Pokemon.
 - A Pokemon can resist the process and break out. A breakout may destroy the ball.
 - A fully fainted Pokemon cannot dematerialize, be newly captured, or be recalled until it recovers sufficiently.
-- Fainting breaks the active Pokeball connection --- after recovery, the Pokemon must be recaptured/relinked to restore recall. The emotional bond and legal registration remain intact.
+- Fainting breaks the active Pokeball connection — after recovery, the Pokemon must be recaptured/relinked to restore recall. The emotional bond and legal registration remain intact.
 - Fainted Pokemon remain physically vulnerable. Amber will not abandon the Pidgey where it fell.
 
 ### Money and supply

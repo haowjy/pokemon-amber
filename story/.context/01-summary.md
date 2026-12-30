@@ -15,28 +15,13 @@ updated: 2026-08-08
 
 For [Chapter 1](../01-truck-kun-strikes-again.md)
 
-Amber awakens in a clone tank as Mewtwo escapes Dr. Fuji's laboratory. Her only old-world memory is a Shadow Mewtwo raid ticking down on her phone, followed by a horn, headlights, and nothing.
+A college student wakes in a tank of orange fluid, in a body that is too small. The last things remembered are a Shadow Mewtwo raid on a phone, a horn, headlights and a truck.
 
-- Story: [Chapter 1](../01-truck-kun-strikes-again.md)
-
-## What happens:
-### 1. Tank awakening and remembered fragments:
-*   Consciousness returns in a thick, amber fluid within a container; Amber has no memory of how she arrived and questions whether she is dead or alive.
-*   Her last remembered fragments are a Shadow Mewtwo raid ticking down on her phone, a horn, and headlights. The laboratory tremor follows immediately.
-
-### 2. Awakening and discovery:
-*   The container shatters, and a middle-aged man (later identified as Dr. Fuji) catches her, expressing relief and calling her "Amber."
-*   Amber discovers her voice is young and high-pitched, and observes a real Mewtwo causing havoc in the laboratory.
-
-### 3. Escape and revelation:
-*   Mewtwo makes eye contact with Amber, and a fleeting connection is perceived before an Arcanine's attack. Mewtwo then blasts through the ceiling and escapes.
-*   Amidst alarms and structural chaos, Amber connects the dots: Mewtwo, a laboratory, and the man she realizes is Dr. Fuji.
-*   Dr. Fuji confirms Amber is his daughter, vows to "fix it all," and carries her through the burning facility, past other destroyed clone tanks, into a lavish mansion.
-*   Amber notices Dr. Fuji's injuries (blood seeping through his suit), but he remains focused on her escape.
-
-## Potential speculation:
-*   **Isekai displacement:** The disconnected phone memory, sudden tank awakening, and mismatch between Amber's mind and body suggest an isekai premise.
-*   **Mewtwo connection:** The eye contact and perceived connection between Mewtwo and Amber could imply a shared origin or a deep psychic link, possibly due to Amber's clone nature or a deeper, unknown bond.
-*   **Dr. Fuji's motives:** Dr. Fuji's desperation to "fix it all" and his focus on Amber hint at profound grief over the original Amber's loss, and he might view the new Amber as a means to atone for past failures or achieve an idealized family.
-*   **Cloning program scope:** The presence of other shattered clone tanks and a glitching Kadabra variant suggests that Dr. Fuji's research extends beyond Mewtwo and Amber, potentially involving a larger-scale cloning program with other escaped or unstable creations.
-*   **Covert operations:** The transition from a sterile lab to a lavish mansion interior, combined with the clandestine nature of the facility, implies that Dr. Fuji's work is either secretly funded by a powerful organization (like Team Rocket, as later revealed) or backed by his own substantial resources, raising questions about the ethics and reach of his scientific endeavors.
+- The tank breaks. A crying middle-aged man catches her, calls her Amber and wraps her in his lab coat. Her voice is a little girl's.
+- A real Mewtwo is loose in the lab. It meets her eyes and stops, until a blast of fire hits it.
+- She works out from the first film that the man is Dr. Fuji. He says she is his Amber.
+- Fuji carries her away from falling concrete. She sees other broken tanks like hers and puts it out of her mind.
+- An Arcanine slams Mewtwo into a wall. Mewtwo looks at her a second time, then breaks out through the ceiling.
+- Fuji shields her from the debris. His back is bleeding, and he says he is fine.
+- He leads her by the arm through a mansion where a few scientists are panicking, with fire spreading behind them.
+- With trees around them, he promises they can fix everything: their family, their life. He doesn't let go of her arm.

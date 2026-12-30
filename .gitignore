@@ -23,7 +23,11 @@ pokemon-amber-xml/_meta.xml
 .codex/
 .opencode/
 .pi/
+.agy/
 
 .clipboard/
 
 mars.lock
+
+# Clean reading copies, rebuilt by scripts/clean_chapters.py
+/clean/

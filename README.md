@@ -37,12 +37,13 @@ Meridian skills help the AI understand the story's voice, tone, and conventions.
 story/
 ├── 01-truck-kun-strikes-again.md   # one file per chapter, author comments included
 ├── ...
-├── .context/                       # each chapter's summary, notes and plan (spoilers)
+├── .context/                       # each chapter's summary, outline and notes (spoilers)
 └── CHANGELOG.md                    # changes to published chapters
+kb/                                 # characters, world, plans and style guides (spoilers)
 skills/                             # publishing to fiction sites
 ```
 
-Comments in a chapter (`<!-- ... -->`) are the author's working notes and are removed before publishing. World and character notes are kept in a [separate knowledge base](https://github.com/haowjy/writing-kb/tree/main/pokemon-amber/kb), which is full of spoilers.
+Comments in a chapter (`<!-- ... -->`) are the author's working notes and are removed before publishing. World and character notes are in [`kb/`](kb/README.md), which is full of spoilers.
 
 ---
 

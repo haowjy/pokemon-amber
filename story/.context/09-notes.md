@@ -29,30 +29,24 @@ Original character (OC):
 - Characterized by apocalyptic yawns
 
 ### Erika
-Based on Erika from the Pokémon games ([Bulbapedia][bulbapedia-erika]):
+Based on Erika from the Pokémon games ([Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Erika)):
 - Gym trainer working toward becoming Gym Leader (not yet official leader)
 - Uses a pager/communication device
 - Assigns Mary to investigate Oddish theft
 - Suggests solving the case could improve Mary's standing with the board
 
 ### Mary
-Based on Cooltrainer Mary from Celadon Gym ([Bulbapedia][bulbapedia-celadon-gym]):
+Based on Cooltrainer Mary from Celadon Gym ([Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Celadon_Gym)):
 - Currently suspended from official gym battles
 - Assigned to investigate Oddish theft
 - Has Bellsprout partner
 - Leads investigation through Celadon's shops and Game Corner
 
 ### Kaede (Unnamed in Prose)
-Based on Kaede from the manga "How I Became a Pokémon Card" ([Bulbapedia][bulbapedia-kaede]):
+Based on Kaede from the manga "How I Became a Pokémon Card" ([Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Kaede)):
 - Childhood friends with Erika, the Celadon Gym Leader
 - Severely allergic to pollen, flowers, and Grass-type Pokémon in general (hence constant sneezing around Oddish)
 - In the original manga, she's a member of Team Rocket (though Erika is oblivious to this)
 - Has an Oddish that later evolved into Gloom in the manga
 - Often pictured sneezing, looking tired, and clutching her runny nose
 - In this chapter: caught stealing Oddish, chased through Game Corner, captured by Mary's Bellsprout
-
-
-
-[bulbapedia-erika]: https://bulbapedia.bulbagarden.net/wiki/Erika
-[bulbapedia-celadon-gym]: https://bulbapedia.bulbagarden.net/wiki/Celadon_Gym
-[bulbapedia-kaede]: https://bulbapedia.bulbagarden.net/wiki/Kaede

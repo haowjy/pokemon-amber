@@ -42,7 +42,7 @@ Electabuzz snarled as it threw random bursts of electricity, trying to locate it
 
 "Straight through the front door!" I shouted through coughs before I could stop myself. "They're moving outside!"
 
-Electabuzz paused for a fraction of a second as his head---a blurry shadow within the flame vortex---snapped toward me.
+Electabuzz paused for a fraction of a second as his head—a blurry shadow within the flame vortex—snapped toward me.
 
 Dr. Fuji's face darkened as he heard my voice. Magmar snapped its beak shut and both trainer and Pokemon quickly shifted to the side.
 
@@ -132,13 +132,13 @@ Several paces away, Magmar stood heaving, smoke curling from its beak-like mouth
 
 'Is this really Pokemon?'
 
-"Electabuzz!" Ash cried as he started to rush straight onto the battlefield---toward the collapsed Electric-type, crushed between two layers of dirt, fainted with swirls in its eyes.
+"Electabuzz!" Ash cried as he started to rush straight onto the battlefield—toward the collapsed Electric-type, crushed between two layers of dirt, fainted with swirls in its eyes.
 
 "No! Wait!" I shouted and lunged forward, tackling Ash to the ground.
 
-"Get---Get off me!" Ash shouted as he attempted to push me off him.
+"Get—Get off me!" Ash shouted as he attempted to push me off him.
 
-Dr. Fuji looked down at his once-pristine suit, now caked with dirt and ash. The bouquet of flowers he'd brought---variously colored dahlias---lay crushed and scattered around him, petals torn and stems broken.
+Dr. Fuji looked down at his once-pristine suit, now caked with dirt and ash. The bouquet of flowers he'd brought—variously colored dahlias—lay crushed and scattered around him, petals torn and stems broken.
 
 "The night's ruined!" he screamed, slamming what remained of the bouquet into the ground. He stared at the broken stems, breathing hard.
 
@@ -222,11 +222,11 @@ I looked up.
 
 His face contorted, but the words kept coming.
 
-"When you tried to clone Amber, you somehow pulled me into her body instead---a twenty-year-old from another world entirely. I died, and then I woke up in your lab. I've been wearing her dresses, living in her house, pretending to be your daughter. But I'm not her. I never was. I never will be."
+"When you tried to clone Amber, you somehow pulled me into her body instead—a twenty-year-old from another world entirely. I died, and then I woke up in your lab. I've been wearing her dresses, living in her house, pretending to be your daughter. But I'm not her. I never was. I never will be."
 
 "All this time, you've been dressing a complete stranger in your dead daughter's clothes. Think about how fucked up that is. You've been obsessing over someone you pulled from who knows where, forcing me into this... this sick fantasy of yours."
 
-"You're confused," he said. "The cloning process---"
+"You're confused," he said. "The cloning process—"
 
 A deafening boom thundered behind Dr. Fuji, cutting through whatever his next words were going to be.
 

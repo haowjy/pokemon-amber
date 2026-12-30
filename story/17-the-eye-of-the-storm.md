@@ -269,7 +269,7 @@ My heart hammered against my ribs. "And... my Ditto?" I asked, before catching m
 
 Professor Oak didn't answer immediately. His gaze held mine for a long moment.
 
-Then, he reached toward the bedside table where his personal effects were laid out---his Pokedex, his wallet, and a cluster of Pokeballs. His fingers closed around one in particular.
+Then, he reached toward the bedside table where his personal effects were laid out—his Pokedex, his wallet, and a cluster of Pokeballs. His fingers closed around one in particular.
 
 When he turned back to me, the curiosity in his eyes had been replaced by a gentle reassurance.
 
@@ -277,9 +277,9 @@ When he turned back to me, the curiosity in his eyes had been replaced by a gent
 
 I stared at the red-and-white sphere in his bandaged hand, my breath catching.
 
-"A remarkable Ditto," he continued, his tone taking on that familiar professorial quality. "It transformed into my Dragonite with seemingly equal strength---something I thought impossible for Ditto transformations." He paused. "But when the battle ended, it refused to fight further. Wouldn't even respond to Fuji's commands." His expression softened. "A rather gentle Pokemon at heart."
+"A remarkable Ditto," he continued, his tone taking on that familiar professorial quality. "It transformed into my Dragonite with seemingly equal strength—something I thought impossible for Ditto transformations." He paused. "But when the battle ended, it refused to fight further. Wouldn't even respond to Fuji's commands." His expression softened. "A rather gentle Pokemon at heart."
 
-Slowly, I reached out and took the Pokeball from his hand. The smooth surface felt cool against my palm, but somehow reassuring. The weight of it---the knowledge that Ditto was inside, safe---made something tight in my chest finally loosen.
+Slowly, I reached out and took the Pokeball from his hand. The smooth surface felt cool against my palm, but somehow reassuring. The weight of it—the knowledge that Ditto was inside, safe—made something tight in my chest finally loosen.
 
 <!--
 The slow taking and felt weight let the reunion happen before Amber asks about
@@ -288,7 +288,7 @@ her own future. Knowing Ditto is safe is not a substitute for experiencing relie
 
 "Thank you," I whispered.
 
-Oak watched me for a moment. There was something in his eyes---recognition? Certainty? I couldn't quite place it. Then he simply nodded.
+Oak watched me for a moment. There was something in his eyes—recognition? Certainty? I couldn't quite place it. Then he simply nodded.
 
 <!--
 Oak's familiarity has a basis Amber cannot know yet. Preserve the recognition
@@ -297,7 +297,7 @@ without confirming her guess or explaining the Sam connection.
 
 After a moment, I asked, "So... what happens to me then?"
 
-Professor Oak was quiet for a long moment, choosing his words with care. "Legally---" he began, "I'm not sure. Do you have parents or other relatives?"
+Professor Oak was quiet for a long moment, choosing his words with care. "Legally—" he began, "I'm not sure. Do you have parents or other relatives?"
 
 I shook my head. "I... don't think I would have living relatives besides... Dr. Fuji?"
 
@@ -319,7 +319,7 @@ Professor Oak's brow furrowed for a moment. "I was wondering how long you have u
 
 The word snagged. Journey.
 
-"Wait---when can I go?" I asked, leaning forward before I could stop myself. "On my journey, I mean. Is there an age requirement, or---"
+"Wait—when can I go?" I asked, leaning forward before I could stop myself. "On my journey, I mean. Is there an age requirement, or—"
 
 <!--
 The age question alarms Amber; journey excitement then slips past that guard.
@@ -338,7 +338,7 @@ He was quiet for a moment. His gaze drifted somewhere past me, unfocusing.
 
 The professorial tone dropped away entirely.
 
-"There was one," he said. "I'd heard a rumor---a lost village, deep in the mountains, that nobody had ever found. Nobody even knew if it was real." A faint smile crossed his face. "I was seventeen and very confident."
+"There was one," he said. "I'd heard a rumor—a lost village, deep in the mountains, that nobody had ever found. Nobody even knew if it was real." A faint smile crossed his face. "I was seventeen and very confident."
 
 From across the room, the TV had gone quiet. Ash had turned around on the couch, chin resting on his folded arms, watching Oak with wide eyes. Even Gary had swiveled in his chair.
 

@@ -32,7 +32,7 @@ The replicated objects and exact sequence carry Fuji's attempted reunion; the ab
 
 He was setting down the last plate when Amber's door clicked open. He paused to listen, but she crossed the hall and took her seat without speaking.
 
-Breakfast passed in silence, their knees almost touching beneath the table. He watched her pick at her food and noted the way she held her chopsticks---all wrong, nothing like before. Another difference to fix later.
+Breakfast passed in silence, their knees almost touching beneath the table. He watched her pick at her food and noted the way she held her chopsticks—all wrong, nothing like before. Another difference to fix later.
 
 "Go get dressed," he said when they finished.
 
@@ -50,7 +50,7 @@ Amber froze. Her hands hovered at the white trim before dropping to her sides.
 
 Before putting on his coat, he checked the photograph in its breast pocket. Not the one from the album; this one showed the three of them at the beach, Amber holding her mother's hat against the wind with one hand and clutching his lab coat with the other. He slipped it back into place and returned to the living room.
 
-"I'll likely be late tonight... again," he said. "Ditto will---"
+"I'll likely be late tonight... again," he said. "Ditto will—"
 
 "Ditto will watch me. I know." She sighed and rolled her eyes.
 
@@ -86,17 +86,17 @@ The wall closed behind him, cutting off the chimes. His footsteps rang against t
 
 Fuji accepted the folder without breaking stride. Gideon fell into step beside him and began speaking before Fuji had opened it.
 
-"I backdated everything through the hospital records and inserted it into the League registry databases---birth certificate, vaccination records, medical history, school enrollment, everything. It's all in the official systems now. Anyone who looks will find a perfectly ordinary ten-year-old girl who's lived here all her life." Gideon glanced sideways. "Oh, and Agent Domino was asking about you last night. Said she has something you'll find interesting. She's at the Rose Heights Apartments, Unit 742."
+"I backdated everything through the hospital records and inserted it into the League registry databases—birth certificate, vaccination records, medical history, school enrollment, everything. It's all in the official systems now. Anyone who looks will find a perfectly ordinary ten-year-old girl who's lived here all her life." Gideon glanced sideways. "Oh, and Agent Domino was asking about you last night. Said she has something you'll find interesting. She's at the Rose Heights Apartments, Unit 742."
 
 Voices carried through the conference room door ahead. Fuji slowed to open the folder before going in. "Thank you, Dr. Gideon. That will be all."
 
-"Doctor? About the meeting... some of the admins are saying---"
+"Doctor? About the meeting... some of the admins are saying—"
 
 Fuji entered without waiting for the rest.
 
 Screens covered the conference room walls: damage reports on the left, casualty lists straight ahead, power readings on the right. Junior scientists stood along the back wall while admins occupied the chairs nearest the vacant seat at the head of the table.
 
-Fuji sat at the table's midpoint---likely no longer the head of his own research division---and laid out Gideon's forged records. He didn't need the position now anyway.
+Fuji sat at the table's midpoint—likely no longer the head of his own research division—and laid out Gideon's forged records. He didn't need the position now anyway.
 
 "Twenty-three dead," Admin Archer began. "Forty-five support staff. Billions in equipment." He stood at the front with his hands clasped behind his back, his reflection split across the screens. "And a weapon of unprecedented power loose in the world, when it should've been under our control." He looked directly at Fuji. "Would you care to explain how this happened, Doctor?"
 
@@ -106,15 +106,15 @@ Fuji sat at the table's midpoint---likely no longer the head of his own research
 
 Before Archer could speak again, Dr. Sebastian turned to the scientists at the back. "Dr. Samba, perhaps you could explain the sequence of events from your monitoring station?"
 
-"Ah, yes." Dr. Samba stood and brought several graphs onto the central display. "The readings were unprecedented from the start. Even in stasis, its psychic signature exceeded our strongest Alakazam baseline by several orders of magnitude. But look here---" She highlighted a timestamp. "At 0247 hours, a huge spike in brain activity followed."
+"Ah, yes." Dr. Samba stood and brought several graphs onto the central display. "The readings were unprecedented from the start. Even in stasis, its psychic signature exceeded our strongest Alakazam baseline by several orders of magnitude. But look here—" She highlighted a timestamp. "At 0247 hours, a huge spike in brain activity followed."
 
-"The containment system---" Archer began.
+"The containment system—" Archer began.
 
-"Was operating at maximum capacity," Samba continued. "But the power levels kept climbing. Each spike was stronger than the last, until..." The graph rose off the scale. "Until---"
+"Was operating at maximum capacity," Samba continued. "But the power levels kept climbing. Each spike was stronger than the last, until..." The graph rose off the scale. "Until—"
 
 "Until it escaped," Archer said. "We created something we couldn't control."
 
-"The evolutionary acceleration was unprecedented." Dr. Zager leaned forward. "If we could replicate even a fraction of that growth rate in other specimens---"
+"The evolutionary acceleration was unprecedented." Dr. Zager leaned forward. "If we could replicate even a fraction of that growth rate in other specimens—"
 
 "Replicate?" Dr. Namba laughed once. "Half of our other research was destroyed. Most of it... gone without hope of recovery. The legendary capture systems, the fusion experiments..." He glanced at the photographs of the ruins behind him. "The Evolution Acceleration lab is a crater. And ten years of my strength augmentation research, gone."
 
@@ -170,7 +170,7 @@ Dr. Sebastian cleared his throat and replaced the power readings with a list of 
 
 "And the legendary capture projects?"
 
-Dr. Zager brought up a new set of files. "Most of our legendary capture research data was recovered. The theoretical frameworks for containing Mew, the legendary birds, even Celebi---"
+Dr. Zager brought up a new set of files. "Most of our legendary capture research data was recovered. The theoretical frameworks for containing Mew, the legendary birds, even Celebi—"
 
 "Theoretical being the operative word," someone muttered.
 
@@ -184,7 +184,7 @@ Fuji finished the line he was reading and set the documents down.
 
 "Could the legendary containment systems for Mew work on it?" Ariana asked.
 
-Dr. Zager shook his head. "Those were designed around Mew's specific abilities---transformation, teleportation. Mewtwo..." He studied the destruction footage. "Mewtwo is far more aggressive."
+Dr. Zager shook his head. "Those were designed around Mew's specific abilities—transformation, teleportation. Mewtwo..." He studied the destruction footage. "Mewtwo is far more aggressive."
 
 The discussion returned to the lost equipment and whether any of it could contain Mewtwo. Giovanni listened from the head of the table. His Persian stretched at his feet. When the same arguments began again, he raised one hand.
 
@@ -206,15 +206,15 @@ The prospect of another Mewtwo remains fused in Fuji's thinking with another, mo
 
 The meeting continued into the night. Field operatives reported no further psychic disturbances, suggesting Mewtwo had learned to mask its signature. Division heads argued over resources while Giovanni asked questions from the head of the table.
 
-"The Evolution Research Division needs priority funding---"
+"The Evolution Research Division needs priority funding—"
 
-"Funding? Half our containment specialists are dead---"
+"Funding? Half our containment specialists are dead—"
 
-"That power level alone would justify the entire budget---"
+"That power level alone would justify the entire budget—"
 
-"Did you see what it did to the psychic dampeners? They melted---"
+"Did you see what it did to the psychic dampeners? They melted—"
 
-"Our supporters wouldn't have the funds---"
+"Our supporters wouldn't have the funds—"
 
 At last Giovanni stood. "I expect daily updates."
 

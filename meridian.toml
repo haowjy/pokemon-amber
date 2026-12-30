@@ -88,9 +88,7 @@ retention_days = -1  # keep sessions for the writing-assistant real-use benchmar
 # -- Context source examples -------------------------------------------------
 
 [context.kb]
-source = "git"
-remote = "git@github.com:haowjy/writing-kb.git"
-path = "pokemon-amber/kb"
+path = "kb"
 
 [context.work]
 source = "git"

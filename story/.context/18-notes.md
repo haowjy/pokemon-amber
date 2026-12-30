@@ -8,12 +8,12 @@ For [Chapter 18](../18-the-road-opens.md)
 
 ## Load
 
-- [Arc 0 handoff][arc0-handoff]
-- [Arc 1 overview][arc1-overview]
-- [Amber][amber-mc]
-- [Ditto][ditto-ref] / [Ditto identity][ditto-id]
+- [Arc 0 handoff](../../kb/wiki/planning/arcs/00-perfect-family/handoff.md)
+- [Arc 1 overview](../../kb/wiki/planning/arcs/01-kanto-year-1/overview.md)
+- [Amber](../../kb/wiki/reference/characters/humans/amber-mc.md)
+- [Ditto](../../kb/wiki/reference/characters/pokemon/amber-team/ditto.md) / [Ditto identity](../../kb/wiki/planning/team-arcs/amber/ditto-identity.md)
 - [ch17 summary](17-summary.md)
-- [Licensing][licensing]
+- [Licensing](../../kb/wiki/reference/world/systems/trainers/licensing.md)
 
 Beats: [plan](18-plan.md). Do not recap the handoff in prose.
 
@@ -27,11 +27,11 @@ Beats: [plan](18-plan.md). Do not recap the handoff in prose.
 - Ditto rides in its Pokeball for the ceremony. After Oak's speech, brief banter, and Oak shushing Amber with a raised finger ("Let me finish."), Amber cracks a smile and presses the big red button to raise the domes on the starter trio (Cyndaquil, Eevee, Electrike). Oak runs through the trio as if she were picking one; Amber already knows they aren't for her, smiles, shakes her head, and hands over Ditto's ball ("Ditto"). Oak nods knowingly, registers Ditto on a machine, and returns her ID and ball with a mainline-game parody starter sendoff.
 - No Ditto object-copy. Scarf posture is not a transform. Post-timeskip Ditto mechanics: live copy plus a ~1--3 day / ~10-form memory buffer before forms jumble, with Fuji's old protocol list and ranch aces gone; Amber starts the journey still assuming game-Ditto rules and discovers the memory buffer on the road (no Arcanine reveal).
 - Delia's asymmetry stays warm and unresolved; first "Mom" is not required.
-- Oak's demeanor: tough, restrained "strong old man" --- warm and dry with Amber, never complaining. Oak gave Amber Fuji's Ditto years ago after deliberately hiding it from Lance so it would not be confiscated.
+- Oak's demeanor: tough, restrained "strong old man" — warm and dry with Amber, never complaining. Oak gave Amber Fuji's Ditto years ago after deliberately hiding it from Lance so it would not be confiscated.
 
 ### Household Relationships
 
-- From Amber's side, Delia is an affectionate, friendlike cohabitant after four years together. Delia's affection is maternal --- she hugs Amber and calls her her daughter --- while Amber feels awkward returning "Mom" and answers "Thanks... Delia." Delia is comfortable with that; their asymmetry is neither grievance nor debt.
+- From Amber's side, Delia is an affectionate, friendlike cohabitant after four years together. Delia's affection is maternal — she hugs Amber and calls her her daughter — while Amber feels awkward returning "Mom" and answers "Thanks... Delia." Delia is comfortable with that; their asymmetry is neither grievance nor debt.
 - Ash is little-brother-like to Amber. She has helped him regain his energetic footing after Stephen's death; Chapter 18 need not explain a recovery process or imply that his present energy is false.
 
 ### Graduation and Journey Age (August 2026)
@@ -60,7 +60,7 @@ Beats: [plan](18-plan.md). Do not recap the handoff in prose.
 ### Post-Graduation Paths
 
 - The dominant post-graduation trainer paths are an independent journey or attendance at a trainer school (trainer school is the main gateway into Gym programs; Gyms recruit out of trainer school rather than running a rigid prestige ladder over independent trainers). Ordinary academic, vocational, and direct-work paths also exist.
-- Avoid framing one trainer path as inherently more prestigious than another --- standing depends on how well a trainer performs. Oak's personal sponsorship functions like a fully funded elite placement.
+- Avoid framing one trainer path as inherently more prestigious than another — standing depends on how well a trainer performs. Oak's personal sponsorship functions like a fully funded elite placement.
 - **Journey** is the ordinary character-facing term for traveling independently to train and challenge Gyms. **Circuit** may describe the structure in planning documents but should not replace natural speech.
 
 ### Lab Sendoff, Pokedex, and Mega Stone (September 2026)
@@ -76,8 +76,8 @@ Beats: [plan](18-plan.md). Do not recap the handoff in prose.
 ### Oak's bond research — the iceberg
 
 - Oak's lab studies Human–Pokemon dynamics, general Pokemon biology/classification, and maintains the Pokedex.
-- **The iceberg (NOT stated in prose; annotation/subtext only):** the trainer–Pokemon partnership is symbiotic and cultivation-like. The bond is a growth medium --- the deeper the mutual trust, the faster both partners develop, compounding across shared time and adversity. The Pokemon's body and abilities strengthen beyond its solitary baseline; the human is altered too (perception, intuition, latent capacity). A clean survey comparison is structurally unavailable, because human-raised Pokemon are bonded from the egg, so the only "unbonded" specimens are wild/feral --- a differently selected population.
-- **Culmination:** at sufficient bond depth the latent biology is briefly rewritten --- Mega Evolution. The Mega Stone is the key that, combined with a peak bond, unlocks that potential.
+- **The iceberg (NOT stated in prose; annotation/subtext only):** the trainer–Pokemon partnership is symbiotic and cultivation-like. The bond is a growth medium — the deeper the mutual trust, the faster both partners develop, compounding across shared time and adversity. The Pokemon's body and abilities strengthen beyond its solitary baseline; the human is altered too (perception, intuition, latent capacity). A clean survey comparison is structurally unavailable, because human-raised Pokemon are bonded from the egg, so the only "unbonded" specimens are wild/feral — a differently selected population.
+- **Culmination:** at sufficient bond depth the latent biology is briefly rewritten — Mega Evolution. The Mega Stone is the key that, combined with a peak bond, unlocks that potential.
 - **Payoff / use:** this thread justifies the later Oak–Rowan joint work and the Mega Stone on Oak's bench, and gives Amber's eventual Mega-capable bond a coherent foundation. Keep the cultivation framing OFF-PAGE; let the stone and Rowan's visit carry it as implication rather than explaining the theory to readers in Chapter 18.
 
 ### License & Registration
@@ -85,7 +85,7 @@ Beats: [plan](18-plan.md). Do not recap the handoff in prose.
 - Amber completes the Trainer License requirements offscreen as part of her normal post-graduation journey, with Oak's sponsorship. By departure she is licensed to carry three Pokemon (Ditto + 2 open slots).
 - The limit is simultaneous carry, not a lifetime catch quota; she can transfer or surrender a Pokemon to reopen a slot. Instantaneous transfer terminals are being trialed at select Pokemon Centers during her first journey year. Amber knows to ask for the beta service and can send a Pokemon to Oak's ranch; the network becomes broadly available the following year.
 - The competency test, paperwork, and bureaucracy are not shown. None of it is story.
-- Existing [trainer licensing worldbuilding][licensing] supports this: no age restriction on Trainer ID, Trainer License is a separate "more substantive" evaluation, and Oak's sponsorship is the equivalent of a full scholarship.
+- Existing [trainer licensing worldbuilding](../../kb/wiki/reference/world/systems/trainers/licensing.md) supports this: no age restriction on Trainer ID, Trainer License is a separate "more substantive" evaluation, and Oak's sponsorship is the equivalent of a full scholarship.
 
 ### Route & Geography
 
@@ -94,19 +94,11 @@ Beats: [plan](18-plan.md). Do not recap the handoff in prose.
 
 ### Vocational School Framing (pending)
 
-- Author direction: badges function like grades/scores for placement. More badges → better vocational school / high school after the journey. The whole system is "aged down" --- journey is the college equivalent, badges determine what comes after.
+- Author direction: badges function like grades/scores for placement. More badges → better vocational school / high school after the journey. The whole system is "aged down" — journey is the college equivalent, badges determine what comes after.
 - Not yet written into KB worldbuilding docs. Fits the existing `trainer-paths.md` framework. Capture formally when ready.
 
 ## KB References
 
-- [Arc 1 overview][arc1-overview]
-- [Trainer licensing][licensing]
-- [Professor Oak][oak]
-
-[arc0-handoff]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/planning/arcs/00-perfect-family/handoff.md
-[arc1-overview]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/planning/arcs/01-kanto-year-1/overview.md
-[amber-mc]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/reference/characters/humans/amber-mc.md
-[ditto-ref]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/reference/characters/pokemon/amber-team/ditto.md
-[ditto-id]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/planning/team-arcs/amber/ditto-identity.md
-[licensing]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/reference/world/systems/trainers/licensing.md
-[oak]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/reference/characters/humans/professor-oak.md
+- [Arc 1 overview](../../kb/wiki/planning/arcs/01-kanto-year-1/overview.md)
+- [Trainer licensing](../../kb/wiki/reference/world/systems/trainers/licensing.md)
+- [Professor Oak](../../kb/wiki/reference/characters/humans/professor-oak.md)

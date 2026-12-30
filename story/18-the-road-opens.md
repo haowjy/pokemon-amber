@@ -120,11 +120,11 @@ Beats:
 - This is where the time-measure lands: her accumulated years in this building are felt through the animals and rooms she passes, not narrated up front. Moved here from Scene 1.
 - The quiet is wrong: everyone is already off work. Unexplained here.
 - Back inside, Oak's bench. The unlabeled stone under its dome: amber/violet/blue bands, a double spiral. Amber recognizes a Mega Stone and cannot identify the species; she cannot ask without exposing what she knows.
-- The package box beside the dome. Amber reads the sender out of curiosity: Professor Rowan (and possibly a second, Hoenn name --- Steven Stone, pending confirmation). Concrete provenance without Oak explaining it.
+- The package box beside the dome. Amber reads the sender out of curiosity: Professor Rowan (and possibly a second, Hoenn name — Steven Stone, pending confirmation). Concrete provenance without Oak explaining it.
 - Oak catches her. A dry line; he lets it go, the way he has for four years.
 - Oak reveals he closed the lab early for her. The party begins: assistants, presents, and Ash, who is there. The workshop's specific affection, not a crowd inventory.
 - Oak hands over the Pokedex prototype. Functions (settled): image scan, approximate level, estimated height, estimated weight, type. No species name yet.
-- Amber, having understood the device, asks something like "no wacky descriptions?" Oak takes the request seriously and writes it down. Amber clocks what she has just done --- did she effectively cause the future Pokedex's weird entries? Play the paradox as dry comedy, not as a lore lecture. The in-world source of those descriptions, later, is historical folklore (thin official records), which is why they read strangely.
+- Amber, having understood the device, asks something like "no wacky descriptions?" Oak takes the request seriously and writes it down. Amber clocks what she has just done — did she effectively cause the future Pokedex's weird entries? Play the paradox as dry comedy, not as a lore lecture. The in-world source of those descriptions, later, is historical folklore (thin official records), which is why they read strangely.
 -->
 
 <!--
@@ -140,7 +140,7 @@ Beats:
 - "Thanks... Delia." Honest limit, kept warm.
 - Home; all smiles as she packs. The awkwardness sits beside the joy, not above it.
 
-CANDIDATE (try, may delete): an explicit statement of Amber's goal --- explore the world of Pokemon, the same childhood dream --- placed here on the walk home. Author may prefer it in Scene 4 or cut it entirely.
+CANDIDATE (try, may delete): an explicit statement of Amber's goal — explore the world of Pokemon, the same childhood dream — placed here on the walk home. Author may prefer it in Scene 4 or cut it entirely.
 Boundary: no reconciliation, no guilt, no first "Mom," no debt.
 -->
 

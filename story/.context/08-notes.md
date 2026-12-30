@@ -27,13 +27,9 @@ Original character (OC):
 - About to accidentally reveal HP UP production secrets before Erika stops her
 
 ### Erika (First Appearance)
-Based on Erika from the Pokémon games ([Bulbapedia][bulbapedia-erika]):
+Based on Erika from the Pokémon games ([Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Erika)):
 - In this story, she's a gym trainer working toward becoming Gym Leader (not yet the official leader)
 - Wears traditional yellow kimono with blue Pokéball patterns
 - Dark hair with wooden flower ornaments
 - Graceful and commanding presence
 - First appears in security office, shows warmth to Amber
-
-
-
-[bulbapedia-erika]: https://bulbapedia.bulbagarden.net/wiki/Erika

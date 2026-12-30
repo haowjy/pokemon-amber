@@ -40,7 +40,7 @@ He'd been tenured at Celadon University while Stephen was probably still fumblin
 
 There was still no sign of Stephen. Fuji opened the folder again and shuffled through the photographs, their edges going soft with all the handling. The bottle beside his shoe was empty now.
 
-That cheerful blue house of hers, with its wooden swing and carefully tended garden beds, kept swimming before his eyes. Such *pastoral mediocrity*. Yet she'd chosen that---chosen Stephen---over everything he'd accomplished, everything he'd promised her he'd do.
+That cheerful blue house of hers, with its wooden swing and carefully tended garden beds, kept swimming before his eyes. Such *pastoral mediocrity*. Yet she'd chosen that—chosen Stephen—over everything he'd accomplished, everything he'd promised her he'd do.
 
 Footsteps sounded on the gravel. Stephen was right on schedule, probably heading home to make dinner in that cozy kitchen. The words Dr. Fuji had rehearsed all day deserted him. His hand found a Pokeball in his pocket.
 
@@ -50,11 +50,11 @@ He stood. The bottle went over in the leaves behind him and he left it there.
 
 Stephen stopped, his briefcase shifting in his grip.
 
-"Dr. Fuji." He spoke like someone approaching a wounded Pokemon. "What you're doing with that child... Delia told me everything about Amber. About what happened. I understand what you went through, but---"
+"Dr. Fuji." He spoke like someone approaching a wounded Pokemon. "What you're doing with that child... Delia told me everything about Amber. About what happened. I understand what you went through, but—"
 
 "Understand?" Dr. Fuji's hand tightened around the Pokeball. "You understand? I was reconstructing genetic sequences while you were still learning how to operate a centrifuge. I brought our daughter back while you were... what? Filing reports? Cleaning test tubes?"
 
-"Sir, please." Stephen set his briefcase down slowly. He reached toward his neck, then patted his shirtfront. "I was a trainer and soldier. But that's besides the point. You're not thinking clearly. Why don't we---"
+"Sir, please." Stephen set his briefcase down slowly. He reached toward his neck, then patted his shirtfront. "I was a trainer and soldier. But that's besides the point. You're not thinking clearly. Why don't we—"
 
 "I brought her back!" The words burst out of him. "I did what no one else could do, what they said was impossible. And now you... you dare to judge me? To stand there in what should be *my* house, with my wife, while my daughter..."
 
@@ -64,7 +64,7 @@ His hands clenched at his sides. For a moment, only his breathing filled the air
 
 The pink blob surged upward, twisting until a massive serpentine form blocked the afternoon sun.
 
-Stephen stumbled backward, fumbling in his pockets for a Pokeball. "Poliwag, help---"
+Stephen stumbled backward, fumbling in his pockets for a Pokeball. "Poliwag, help—"
 
 The tiny tadpole materialized beneath Ditto-Gyarados's coils. A tremor passed through the great serpent's body.
 
@@ -72,7 +72,7 @@ The tiny tadpole materialized beneath Ditto-Gyarados's coils. A tremor passed th
 
 Pink-purple flames engulfed the path. Poliwag tried to dodge and vanished into the blast.
 
-When the dust cleared, Poliwag lay motionless in a scorched crater. Stephen ran for it. "Poliwag! Are you---"
+When the dust cleared, Poliwag lay motionless in a scorched crater. Stephen ran for it. "Poliwag! Are you—"
 
 "Hyper Beam."
 

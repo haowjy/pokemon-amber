@@ -4,9 +4,13 @@ url = "https://github.com/haowjy/creative-writing-skills"
 [dependencies.meridian-prompter]
 url = "https://github.com/haowjy/meridian-prompter"
 
-[dependencies.writing-sync]
-url = "https://github.com/haowjy/writing-sync"
+[dependencies.meridian-flow-plugin]
+url = "https://github.com/haowjy/meridian-flow-plugin"
+
+# [dependencies.writing-sync]
+# url = "https://github.com/haowjy/writing-sync"
 
 [settings]
-targets = [".codex", ".opencode", ".claude", ".pi"]
+targets = [".codex", ".opencode", ".claude", ".pi", ".agy"]
 models_cache_ttl_hours = 24
+min_mars_version = "0.57.0"

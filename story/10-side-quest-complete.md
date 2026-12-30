@@ -14,7 +14,7 @@ With the chase over, I finally had a chance to look around. Half the neon signs 
 
 "Your brother?" Mary kept a hand on my shoulder. "Tell us about him."
 
-"He's---" Another sneeze interrupted her explanation, and I watched as Mary instinctively moved to help her sit up. "Hiro's only six, and the hospital said---" She broke off, wiping her nose with her sleeve. "They said they couldn't do anything without proper registration, but we don't have---we can't---"
+"He's—" Another sneeze interrupted her explanation, and I watched as Mary instinctively moved to help her sit up. "Hiro's only six, and the hospital said—" She broke off, wiping her nose with her sleeve. "They said they couldn't do anything without proper registration, but we don't have—we can't—"
 
 Healthcare. Right. In all my hours of playing Pokemon, healing had just been a cheerful jingle at a Pokemon Center. I'd never thought about human hospitals here, or if they were as nightmarish about insurance as back in my world.
 
@@ -100,7 +100,7 @@ Weepinbell let out a pained "BEEEELL!" as it tumbled backward. Though it righted
 
 "Circle around for Wing Attack!" The challenger pressed the advantage. Golbat's wings cut sharp crescents through the humid greenhouse air.
 
-Erika watched the bat Pokemon bank into position. Three heartbeats passed. Then---
+Erika watched the bat Pokemon bank into position. Three heartbeats passed. Then—
 
 "Wrap, then slam!"
 
@@ -132,11 +132,11 @@ Erika released her Tangela. The challenger's Golbat was still airborne, but its 
 
 "Tangela, Ingrain!" At Erika's command, Tangela let out a deep "TANG!" as a mass of vines burrowed into the arena floor, anchoring itself.
 
-"Don't give it time---Golbat, Screech then Wing Attack!" The challenger went after the immobile target. Golbat's "SCREEEEEE!" made everyone wince as it dove toward Tangela.
+"Don't give it time—Golbat, Screech then Wing Attack!" The challenger went after the immobile target. Golbat's "SCREEEEEE!" made everyone wince as it dove toward Tangela.
 
-"Stun Spore---blanket the air!" Some of Tangela's vines writhed, releasing a shimmering cloud of yellow-gold spores between the combatants. The challenger smiled.
+"Stun Spore—blanket the air!" Some of Tangela's vines writhed, releasing a shimmering cloud of yellow-gold spores between the combatants. The challenger smiled.
 
-"Same as before---Gust!" the challenger called. Golbat's wings spread wide.
+"Same as before—Gust!" the challenger called. Golbat's wings spread wide.
 
 Vines erupted from the floor behind Golbat. They'd been spreading through the arena during Ingrain. One caught a wing and knocked Golbat through the edge of the spore cloud. Its wings stiffened, sending it tumbling.
 
@@ -164,7 +164,7 @@ I didn't get the chance to follow up before we joined Erika in the Staff hallway
 
 "That should be my last challenger for today." Erika said as we walked. "So what did you find?"
 
-Mary quickly outlined what we'd found: Kaede's theft wasn't corporate espionage, but a desperate attempt to help her brother Hiro in the 'Factory Ward.' "The kid's really sick---fever or something. Our Oddish won't leave him."
+Mary quickly outlined what we'd found: Kaede's theft wasn't corporate espionage, but a desperate attempt to help her brother Hiro in the 'Factory Ward.' "The kid's really sick—fever or something. Our Oddish won't leave him."
 
 At the description of Hiro's symptoms, Erika quickened her pace. "Sludge Fever. I guess its spreading through the Factory Ward again..."
 
@@ -190,11 +190,11 @@ Kaede kept sneezing and rubbing at her reddened eyes. "I've been trying everythi
 
 Kaede sniffed up a thick glob of snot before looking down guiltily. With a soft whisper, she responded, "Yes... I thought I could make HP UP to extend his life..."
 
-Mary's eyes widened. "That's not---" She caught herself, softening her tone. "HP UP doesn't work like that at all. It doesn't really extend life. It's a supplement that helps Pokemon develop their natural durability over time. Using it on humans could be dangerous---our bodies aren't made to handle those kinds of compounds. It could make him even sicker. You have to buy proper human medicines."
+Mary's eyes widened. "That's not—" She caught herself, softening her tone. "HP UP doesn't work like that at all. It doesn't really extend life. It's a supplement that helps Pokemon develop their natural durability over time. Using it on humans could be dangerous—our bodies aren't made to handle those kinds of compounds. It could make him even sicker. You have to buy proper human medicines."
 
 Kaede's eyes widened in horror. She looked at the Oddish, then back at her brother. "I... I almost..."
 
-"You were desperate," Erika cut in, not looking up from her work. Her hands moved swiftly, crushing leaves into a fine powder. "But now we can help properly. Mary, could you bring that mortar closer? And hold the vial steady---yes, just like that."
+"You were desperate," Erika cut in, not looking up from her work. Her hands moved swiftly, crushing leaves into a fine powder. "But now we can help properly. Mary, could you bring that mortar closer? And hold the vial steady—yes, just like that."
 
 The mixture they created had a sharp, clean scent. Erika administered the first dose, then stayed beside Hiro to watch his breathing. It gradually eased while Oddish continued releasing Sweet Scent.
 

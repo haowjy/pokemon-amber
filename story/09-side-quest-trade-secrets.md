@@ -16,7 +16,7 @@ Moments after Kayla's departure, Erika's hip erupted with high-pitched beeps. Er
 
 Out of the corner of my eye, I caught Mary's slight forward lean, the way her fingers twitched against the folder. But Erika's next words froze that motion mid-twitch.
 
-"Mary," Erika's voice held a gentle reminder rather than a rebuke. "You know you're still suspended from gym battles until further notice." She paused, her next words carefully chosen. "Though I suspect solving our Oddish predicament might help your case with the board." She smiled a knowing smile. "Take Amber with you. She's the one who saw the girl's face. Keep me updated---and Mary, make sure our young friend here doesn't get into any more restricted areas?"
+"Mary," Erika's voice held a gentle reminder rather than a rebuke. "You know you're still suspended from gym battles until further notice." She paused, her next words carefully chosen. "Though I suspect solving our Oddish predicament might help your case with the board." She smiled a knowing smile. "Take Amber with you. She's the one who saw the girl's face. Keep me updated—and Mary, make sure our young friend here doesn't get into any more restricted areas?"
 
 The rhythmic clack of wooden geta against polished floors faded down the hallway, leaving behind the lingering scent of greenhouse flowers and the weight of Mary's unspoken frustration.
 
@@ -26,9 +26,9 @@ The rhythmic clack of wooden geta against polished floors faded down the hallway
 
 The Celadon Department Store had been my first digital pilgrimage in every playthrough, five floors where I'd bankrupt a thousand fictional selves for TMs and evolution stones. Now its real-world counterpart towered over me in concrete and weathered signage.
 
-The automatic doors hissed as air conditioning slapped my face, carrying the citrus tang of cleaning chemicals and something earthier beneath---crushed herbs? Burnt ozone? My nose twitched.
+The automatic doors hissed as air conditioning slapped my face, carrying the citrus tang of cleaning chemicals and something earthier beneath—crushed herbs? Burnt ozone? My nose twitched.
 
-Through the glass, reality flickered between my memories of American malls---all sleek escalators and standardized displays---and this fever dream of retail. A Mr. Mime in pressed black slacks pantomimed a traffic director's role with Broadway flair, its invisible walls parting the human and Pokemon streams like Moses at the retail sea. A Delibird waddled past dragging a returns cart twice its size, tail-bag gaping like Santa's sack after a bender. Somewhere to my left, a child wailed about their Growlithe eating a Poké Doll.
+Through the glass, reality flickered between my memories of American malls—all sleek escalators and standardized displays—and this fever dream of retail. A Mr. Mime in pressed black slacks pantomimed a traffic director's role with Broadway flair, its invisible walls parting the human and Pokemon streams like Moses at the retail sea. A Delibird waddled past dragging a returns cart twice its size, tail-bag gaping like Santa's sack after a bender. Somewhere to my left, a child wailed about their Growlithe eating a Poké Doll.
 
 "First time at a department store?" Mary asked, catching my wide-eyed stare at... everything. "It's really big, right?"
 
@@ -44,7 +44,7 @@ The elevator dinged, brass gates parting to reveal a Machop in pressed bellhop w
 
 We settled into that universal elevator silence. The Machop's reflection flickered between focus and quiet despair as it guided us upward.
 
-The elevator deposited us into what my brain insisted on categorizing as 'Pokemon Nordstrom meets REI'. Racks of performance wear stretched into the distance---moisture-wicking fabrics in every shade of 'serious trainer', interspersed with displays of what looked suspiciously like designer battle accessories. A Furret in a staff vest methodically reorganized a tower of folded quick-dry shirts, its long body wrapping around the display like a living level.
+The elevator deposited us into what my brain insisted on categorizing as 'Pokemon Nordstrom meets REI'. Racks of performance wear stretched into the distance—moisture-wicking fabrics in every shade of 'serious trainer', interspersed with displays of what looked suspiciously like designer battle accessories. A Furret in a staff vest methodically reorganized a tower of folded quick-dry shirts, its long body wrapping around the display like a living level.
 
 "Battle Collection is in the back," Mary said, navigating us through the fashion maze.
 
@@ -52,13 +52,13 @@ The atmosphere shifted as we crossed some invisible retail border. The hum of br
 
 "Good morning," Mary approached the counter, her gym uniform transforming this from shopping trip to official inquiry. "Could you tell us about your current stock of vitamins? Specifically HP UP?"
 
-While Mary handled the official inquiry, I drifted toward the vitamin displays like a moth to particularly expensive flames. The bottles stood in perfect formation, their certification seals catching the light---and their price tags catching my breath. ₽9,800 for an HP UP bottle of vitamins.
+While Mary handled the official inquiry, I drifted toward the vitamin displays like a moth to particularly expensive flames. The bottles stood in perfect formation, their certification seals catching the light—and their price tags catching my breath. ₽9,800 for an HP UP bottle of vitamins.
 
 Each HP UP bore Celadon's Rainbow Badge seal like a designer logo, their green caps marking them as distinctly as a Gucci pattern. CALCIUM and IRON shared Pewter's Boulder Badge with their orange and yellow caps, carrying similarly painful price tags. PROTEIN, ZINC, and CARBOS bore unfamiliar badges, but their prices suggested they came from equally prestigious gyms.
 
 It was surreal seeing them as actual products instead of menu items. Although the lack of any fine print was a bit unsettling to a modern person like me. They didn't have any nutritional facts on them, so who knows what you were making your Pokemon ingest. Although the badges probably meant they were authentic and safe enough.
 
-"---sourced exclusively from Celadon Gym, of course," the clerk's voice filtered back into focus.
+"—sourced exclusively from Celadon Gym, of course," the clerk's voice filtered back into focus.
 
 Mary nodded. "And you haven't noticed anything unusual about supply or demand recently? Any new vendors trying to sell similar products?"
 
@@ -126,13 +126,13 @@ Trainers stumbled with glassy-eyed determination between the casinos and the paw
 
 Shop number twelve looked like it had been squeezed between its neighbors as an afterthought. Before Mary could reach for the door, voices drifted through the thin walls.
 
-"---can't believe you actually did it," the man's voice, somewhere between awe and horror. "You actually stole a Pokemon from the gym?"
+"—can't believe you actually did it," the man's voice, somewhere between awe and horror. "You actually stole a Pokemon from the gym?"
 
-"You said Oddish was the key ingredient," a girl's voice, followed by a sneeze and a huge sniffle, "That if I had the gym's Oddish's spores he might---"
+"You said Oddish was the key ingredient," a girl's voice, followed by a sneeze and a huge sniffle, "That if I had the gym's Oddish's spores he might—"
 
-"Yeah, it is. But it's not like I know how to make HP UP. I'm not an apothecary, I'm a shopkeeper. I just sell the stuff. You know you're gonna get years in prison. And for what? You should've worked up and saved the money to buy it. Hell, even stealing HP UP directly would've---"
+"Yeah, it is. But it's not like I know how to make HP UP. I'm not an apothecary, I'm a shopkeeper. I just sell the stuff. You know you're gonna get years in prison. And for what? You should've worked up and saved the money to buy it. Hell, even stealing HP UP directly would've—"
 
-Another sneeze interrupted him. "Please. My brother, he's---"
+Another sneeze interrupted him. "Please. My brother, he's—"
 
 Before I could process what was happening, Mary threw open the shop door. The bell's discordant chime made both occupants jump. She pulled me in after her.
 

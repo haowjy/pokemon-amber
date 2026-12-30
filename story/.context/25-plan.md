@@ -21,7 +21,7 @@ updated: 2026-08-20
 
 Shift genres after the collapse: from pursuit story to survival/exploration. The chapter introduces Mystery Dungeons properly for the first time, through Alonso's expertise and delight set against Amber and Kyle's alarm, and turns a sealed tomb into a discovered world with a way through.
 
-Reader effect: disorientation opening into wonder. The cave's secret is bigger than the Rocket operation that used it --- and nobody fully understands it, including Rocket.
+Reader effect: disorientation opening into wonder. The cave's secret is bigger than the Rocket operation that used it — and nobody fully understands it, including Rocket.
 
 ---
 
@@ -58,13 +58,13 @@ Reader effect: disorientation opening into wonder. The cave's secret is bigger t
 - Distances, shapes, or passages stop agreeing with ordinary cave geometry.
 - Alonso recognizes what they're in: a Mystery Dungeon. He explains only what they need to survive it, while they prepare and rest.
 
-**Purpose:** The world's stranger layer opens for the first time. Alonso's expertise and ecstasy pay off his Ch. 23-24 introduction --- this is the thing he crossed an ocean, broke, to find. His delight against Amber and Kyle's alarm is the chapter's emotional spine.
+**Purpose:** The world's stranger layer opens for the first time. Alonso's expertise and ecstasy pay off his Ch. 23-24 introduction — this is the thing he crossed an ocean, broke, to find. His delight against Amber and Kyle's alarm is the chapter's emotional spine.
 
 ### 4. Alonso's Wrong Inference
 
 - Alonso reasons that a valuable, unmapped Dungeon explains why Rocket dug in around this cave.
 
-**Purpose:** Dramatic irony. The reader can hold both possibilities: his inference is sensible, and the iceberg truth is the psychic signal. Keeps the Mew thread alive without confirmation, and keeps Rocket's ignorance canonical --- they suspected anomalies at most; they never mapped or understood the Dungeon.
+**Purpose:** Dramatic irony. The reader can hold both possibilities: his inference is sensible, and the iceberg truth is the psychic signal. Keeps the Mew thread alive without confirmation, and keeps Rocket's ignorance canonical — they suspected anomalies at most; they never mapped or understood the Dungeon.
 
 ### 5. Dungeon Texture
 
@@ -76,7 +76,7 @@ Reader effect: disorientation opening into wonder. The cave's secret is bigger t
 
 - The Dungeon can yield modest, meaningful finds.
 
-**Purpose:** Adventure reward that keeps the genre honest --- Dungeons are valuable, which is why people like Alonso chase them. Keep it modest so it never hijacks the survival story into a relic plot.
+**Purpose:** Adventure reward that keeps the genre honest — Dungeons are valuable, which is why people like Alonso chase them. Keep it modest so it never hijacks the survival story into a relic plot.
 
 ### 7. A Way Through
 
@@ -88,10 +88,10 @@ Reader effect: disorientation opening into wonder. The cave's secret is bigger t
 
 ## Iceberg (Not Necessarily Stated On Page)
 
-- The psychic presence Rocket's instruments read is associated with this place. Whether the source is present now, passed through recently, or left a false-positive signature is genuinely unsettled --- including at the author level. Do not resolve it.
+- The psychic presence Rocket's instruments read is associated with this place. Whether the source is present now, passed through recently, or left a false-positive signature is genuinely unsettled — including at the author level. Do not resolve it.
 - Rocket never understood what it was sitting on. Its operation treated the cave as a search site, not as a Dungeon.
 - Rocket's broader activity worsens Mystery Dungeon instability saga-wide; this Dungeon predates and is not caused by the Route 2 operation.
-- This is Alonso's first discovered Dungeon --- the personal payoff of his entire Kanto gamble, arriving as a disaster.
+- This is Alonso's first discovered Dungeon — the personal payoff of his entire Kanto gamble, arriving as a disaster.
 
 ## Constraints
 
@@ -99,7 +99,7 @@ Reader effect: disorientation opening into wonder. The cave's secret is bigger t
 - No Giovanni and no Rocket presence inside the Dungeon.
 - No outside rescue party; the group self-rescues through exploration.
 - Loot stays modest and meaningful, never a major relic.
-- Alonso explains only immediate survival facts --- no lore dump on Dungeon science.
+- Alonso explains only immediate survival facts — no lore dump on Dungeon science.
 - Ursaring's loss and Teddiursa's grief remain present underneath the wonder; the genre shift must not erase them.
 
 ## Unresolved Decisions
@@ -122,22 +122,15 @@ Reader effect: disorientation opening into wonder. The cave's secret is bigger t
 **Superseded (must not silently survive):**
 - The obsolete Gym tour, long wait, and discretionary-badge material formerly attached to this chapter number is deleted rather than moved.
 - Giovanni already inside the Dungeon, "beaten them to the discovery," and guiding them out (deleted).
-- *"Sorry for taking the credit."* --- superseded Giovanni wording from the deleted version; not current intended dialogue.
+- *"Sorry for taking the credit."* — superseded Giovanni wording from the deleted version; not current intended dialogue.
 
 ---
 
 ## References
 
-- [Mystery Dungeons] --- the phenomenon's working mechanics and constraints.
-- [Mystery Dungeon instability thread] --- the saga-level frame (Rocket as accelerant, not cause).
-- [Alonso Quijano] --- why a Dungeon discovery is his personal jackpot.
-- [Ursaring rescue thread] --- the mini-arc spine; grief underneath the wonder.
-- [The Mewtwo thread] --- the open signal question this chapter must not resolve.
-- [Arc 1 overview] --- mini-arc placement.
-
-[Mystery Dungeons]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/reference/world/phenomena/mystery-dungeons.md
-[Mystery Dungeon instability thread]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/planning/saga-threads/mystery-dungeon-instability.md
-[Alonso Quijano]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/reference/characters/humans/alonso-quijano.md
-[Ursaring rescue thread]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/planning/arcs/01-kanto-year-1/ursaring-rescue.md
-[The Mewtwo thread]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/planning/saga-threads/mewtwo-ambertwo.md
-[Arc 1 overview]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/planning/arcs/01-kanto-year-1/overview.md
+- [Mystery Dungeons](../../kb/wiki/reference/world/phenomena/mystery-dungeons.md) — the phenomenon's working mechanics and constraints.
+- [Mystery Dungeon instability thread](../../kb/wiki/planning/saga-threads/mystery-dungeon-instability.md) — the saga-level frame (Rocket as accelerant, not cause).
+- [Alonso Quijano](../../kb/wiki/reference/characters/humans/alonso-quijano.md) — why a Dungeon discovery is his personal jackpot.
+- [Ursaring rescue thread](../../kb/wiki/planning/arcs/01-kanto-year-1/ursaring-rescue.md) — the mini-arc spine; grief underneath the wonder.
+- [The Mewtwo thread](../../kb/wiki/planning/saga-threads/mewtwo-ambertwo.md) — the open signal question this chapter must not resolve.
+- [Arc 1 overview](../../kb/wiki/planning/arcs/01-kanto-year-1/overview.md) — mini-arc placement.

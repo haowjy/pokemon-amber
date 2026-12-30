@@ -12,7 +12,7 @@ For [Chapter 10](../10-side-quest-complete.md)
 ## Character References
 
 ### Erika
-Based on Erika from the Pokémon games ([Bulbapedia][bulbapedia-erika]):
+Based on Erika from the Pokémon games ([Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Erika)):
 - Major chapter showing her gym battle and medical expertise
 - Battles challenger using Weepinbell (defeated) and Tangela (victory)
 - Reveals she's "Gym Trainer Erika" not yet Gym Leader (Mary: "She's way too young to be Gym Leader")
@@ -26,7 +26,7 @@ Based on Erika from the Pokémon games ([Bulbapedia][bulbapedia-erika]):
 - Tangela: Moves include Ingrain, Stun Spore, Constrict, Giga Drain, Vine Whip
 
 ### Mary
-Based on Cooltrainer Mary from Celadon Gym ([Bulbapedia][bulbapedia-celadon-gym]):
+Based on Cooltrainer Mary from Celadon Gym ([Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Celadon_Gym)):
 - Brings Kaede to her apartment, verifies story
 - Returns with Erika for medical help
 - Assists with treatment preparation
@@ -34,7 +34,7 @@ Based on Cooltrainer Mary from Celadon Gym ([Bulbapedia][bulbapedia-celadon-gym]
 - Has Bellsprout partner
 
 ### Kaede
-Based on Kaede from the manga "How I Became a Pokémon Card" ([Bulbapedia][bulbapedia-kaede]):
+Based on Kaede from the manga "How I Became a Pokémon Card" ([Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Kaede)):
 - Childhood friends with Erika, the Celadon Gym Leader
 - Severely allergic to pollen, flowers, and Grass-type Pokémon in general (hence constant sneezing around Oddish)
 - In the original manga, she's a member of Team Rocket (though Erika is oblivious to this)
@@ -49,7 +49,3 @@ Based on Kaede from the manga "How I Became a Pokémon Card" ([Bulbapedia][bulba
 
 - **Fuji's alcohol thread:** Amber smells alcohol on Fuji's breath on the evening train home. Keep this understated as part of the Ch 6 -> Ch 11 -> Ch 13 relapse track (see [Ch 13 notes](13-notes.md)).
 - **Clinic & Gym continuity:** Kayla's HP UP slip stays inferential rather than spelled out; Mary's suspension lift awaits formal board review; Hiro is temporarily stabilized by Oddish while Erika finishes her Gym battle, so waiting through the match holds.
-
-[bulbapedia-erika]: https://bulbapedia.bulbagarden.net/wiki/Erika
-[bulbapedia-celadon-gym]: https://bulbapedia.bulbagarden.net/wiki/Celadon_Gym
-[bulbapedia-kaede]: https://bulbapedia.bulbagarden.net/wiki/Kaede

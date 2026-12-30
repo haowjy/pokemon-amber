@@ -14,6 +14,8 @@ from pathlib import Path
 
 FRONTMATTER = re.compile(r"^---\n(.*?)\n---\n", re.S)
 COMMENT = re.compile(r"<!--.*?-->", re.S)
+# Links to other files in the repo; web links and images are left alone.
+INTERNAL_LINK = re.compile(r"(?<!!)\[([^\]\n]+)\]\((?!https?://|mailto:)[^)\n]+\)")
 INLINE_ESCAPABLE = re.compile(r"\\([\\`*{}\[\]()#+\-.!_~])")
 
 
@@ -54,6 +56,7 @@ def convert(path: Path, chapter: str, frontmatter: re.Match[str] | None = None) 
     body = COMMENT.sub("", raw[frontmatter.end() :]).lstrip()
     if "<!--" in body or "-->" in body:
         raise ValueError(f"Unclosed comment in {path}")
+    body = INTERNAL_LINK.sub(r"\1", body)
     body = re.sub(r"^#\s+.*?\n+", "", body, count=1)
 
     blocks: list[str] = []

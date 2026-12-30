@@ -3,24 +3,35 @@
 A fanfiction about an isekai'd adult consciousness inhabiting Dr. Fuji's clone,
 Amber. Grittier and more realistic than canon; draws on the anime, games and manga.
 
-Chapters live in `story/`, one file each; read [story/AGENTS.md](story/AGENTS.md) before
-working there: where notes and summaries are, how comments work, what to load. The KB (wiki,
-`styles/`, craft `issues/`, `research/`) is outside the repo: find it with
-`meridian context kb` (`$MERIDIAN_CONTEXT_KB_DIR`), never a repo-local `wiki/` or
-`.meridian/kb`. KB pages are kebab-case (`amber-mc.md`).
+## Work in Meridian Flow
 
-## Working in Meridian Flow
+**The story and its notes live in the Meridian Flow Space "Pokemon: Ambertwo"
+(`pokemon-ambertwo-2`).** Read and edit them there, through the `meridian-flow` MCP server:
+call `space_open` first, then pass the chat ID it returns on every call. Chapters are in
+`story/`, story notes in `kb/`. Read the Space's `story/AGENTS.md` before working on a
+chapter and its `kb/AGENTS.md` before changing a note.
 
-**The real story is in the Meridian Flow Space "Pokemon: Ambertwo" (`pokemon-ambertwo`).**
-The chapters here and the KB outside this repo are copies, last matched on 2026-12-28.
-Read and edit the story and its notes in Flow, through the Meridian Flow MCP server. Change
-the copies only to bring them up to date from Flow; nothing syncs the two yet. Flow's
-`bash` works on the Space's files, which your own shell can't see.
+`story/` and `kb/` in this repo are copies, and nothing syncs them with Flow. Don't read
+them for the current story or edit them, except to bring them up to date from Flow. Work in this repo only on what isn't story, such
+as `skills/`, `scripts/` and settings. The publishing skill reads the chapters in this
+repo, so bring them up to date from Flow before publishing.
 
-Start agents with `meridian spawn`, never Flow's `spawn` tool. Each agent opens the
-Space itself, so put the Space name and the paths it needs in its brief. One without a
-working Flow connection can't see the Space: run it on a Claude model with `-m`, or save
-the pages it needs to files and pass those.
+**Sub-agents work in Flow too.** Start them with `meridian spawn`, never Flow's own
+`spawn` tool. In each brief, give:
+
+- the Space (`pokemon-ambertwo-2`), and that the agent must call `space_open` itself, with
+  `agent` set to its own name (`critic`, `reader-sim`), so Flow applies that agent's limits
+  (Flow has no `sweeper`: it opens as `kb-lead`);
+- the Space paths it needs, and the Work and draft to use if it isn't the live version;
+- that if it can't reach Flow it must stop and say so, not fall back to the files here.
+
+Agents that run on Pi can't see Flow yet
+([issue](https://github.com/haowjy/meridian-cli/issues/1582)); the spawn's output names what
+it runs on. `explorer` always does, so start it with `--harness claude -m haiku`.
+
+If Flow is down, tell the author and wait; don't carry on in the old copies.
+
+**Work on `main`,** not on side branches.
 
 ## Writing style
 
@@ -51,18 +62,15 @@ tone shift in the prose without announcing it.
 **Section breaks** are kaomoji, such as `\[@.@]/`, `\[^.^]/` or `-[?.?]-`, where a
 visible scene break is needed.
 
-**Punctuation.** Em dash `---`; ellipsis `...` (no Unicode); plain ASCII `"` and `'`;
+**Punctuation.** Em dash `—`, never `---`; ellipsis `...`, never `…`; plain ASCII `"` and `'`;
 italics for names, emphasis and emotionally charged direct thought.
 
 **Spelling.** `Pokeball`, `Pokedex`, `Potion`, `Pokemon`.
 
 ## Links in repo docs
 
-Inside the repo, use relative Markdown links. Never link a local path outside it,
-including the KB: link the GitHub URL instead, for the KB
-`https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/`. Prefer
-reference-style links (`[shortcut]` in the text, `[shortcut]: https://...` at the
-bottom).
+Use relative Markdown links inside the repo, in chapters too: publishing removes them.
+Never link a local path outside it; use a web address.
 
 ## Talking with the author
 

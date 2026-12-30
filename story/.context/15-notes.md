@@ -15,9 +15,7 @@ Reduce elaborate similes selectively without stripping the battle's sensory pres
 
 ## Electabuzz's Windmill Motion
 
-The windmill comparison specifies Electabuzz's actual fighting motion; retain it rather than treating it as ornamental imagery. The Platinum Pokedex entry describes arm-windmilling to strengthen punches, and Ultra Sun describes the circular motion building electrical charge. See [Electabuzz's Pokedex entries][electabuzz-dex]. This supports the chapter's repeated arm rotations and charge buildup, not a requirement to add new misses or escapes.
-
-[electabuzz-dex]: https://bulbapedia.bulbagarden.net/wiki/Electabuzz_(Pok%C3%A9mon)#Pok%C3%A9dex_entries
+The windmill comparison specifies Electabuzz's actual fighting motion; retain it rather than treating it as ornamental imagery. The Platinum Pokedex entry describes arm-windmilling to strengthen punches, and Ultra Sun describes the circular motion building electrical charge. See [Electabuzz's Pokedex entries](https://bulbapedia.bulbagarden.net/wiki/Electabuzz_(Pok%C3%A9mon)#Pok%C3%A9dex_entries). This supports the chapter's repeated arm rotations and charge buildup, not a requirement to add new misses or escapes.
 
 ## Smokescreen Visibility
 

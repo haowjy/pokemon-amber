@@ -146,7 +146,7 @@ Oak glanced toward Ditto-Dragonite. It flinched, its massive body shrinking slig
 
 Fuji did not look at it.
 
-"While you retired to catalogue Pidgeys and hand out starter Pokemon to children, I pushed beyond the limits of life itself. I created the strongest Pokemon alive. I even brought back---"
+"While you retired to catalogue Pidgeys and hand out starter Pokemon to children, I pushed beyond the limits of life itself. I created the strongest Pokemon alive. I even brought back—"
 
 His voice caught.
 
@@ -254,7 +254,7 @@ Across the yard, Ditto-Dragonite dissolved into a small, quivering pink blob.
 
 Arcanine, Tauros, and Exeggutor froze, their heads snapping toward the smoke. It began to settle, but still hid the place where Oak had stood.
 
-"Hahaha!" Fuji staggered forward, laughing. "He's gone! I won! I beat the Cha---"
+"Hahaha!" Fuji staggered forward, laughing. "He's gone! I won! I beat the Cha—"
 
 A figure emerged from the smoke.
 
@@ -264,7 +264,7 @@ His eyes found Fuji.
 
 Fuji's grin froze.
 
-"Impossible---" he began.
+"Impossible—" he began.
 
 Oak looked past him. Across the street, officers were ushering away the last stragglers.
 

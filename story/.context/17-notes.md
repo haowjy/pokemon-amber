@@ -34,7 +34,7 @@ there rather than treating it as established canon that must be seeded here.
   memory-loss dialogue was stale continuity, not intentional deception.
 - **Pallet Hospital staff:** Use ordinary human medical personnel (doctors and
   nurses), not Nurse Joy, for human patients.
-- **Oak's demeanor:** Tough "strong old man" outside and inside --- e.g.,
+- **Oak's demeanor:** Tough "strong old man" outside and inside — e.g.,
   playfully flexing his bandaged bicep with `"Grandpa's not that weak"` rather
   than complaining.
 
@@ -43,7 +43,7 @@ there rather than treating it as established canon that must be seeded here.
 ### Oak / Sam Connection
 Oak's behavior in this chapter is informed by having met Amber as young Sam during the 4Ever events — which haven't happened yet from Amber's perspective. He carries a nearly fifty-year-old memory of her (about forty-seven years).
 
-- *"There was something in his eyes --- recognition? Certainty?"* — not suspicion about her being unusual; he knows her face
+- *"There was something in his eyes — recognition? Certainty?"* — not suspicion about her being unusual; he knows her face
 - Age question ("How old are you?") — Oak calculating how long until her journey, and therefore when the 4Ever events happen for her. She deflects; he still doesn't know exactly when.
 - The Kitakami story and "I met people I wouldn't trade for anything" — he is not talking about the village. He is talking about Amber. Gary has heard this story a hundred times without knowing what it's actually about.
 - Oak lets her get away with deflections and evasions because he already knows her. Nearly fifty years of knowing.
@@ -56,8 +56,5 @@ He never found out what was on the other side. The story has no ending — that'
 **Future payoff:** Amber is the one who gets through and discovers Kitakami. She tells Oak what was there.
 
 ### Cross-Refs
-- [Professor Oak][oak-wiki] --- full Oak profile, team, timeline
-- [Ashura / Kitakami][ashura-wiki] --- Kitakami lore and Amber's discovery thread
-
-[oak-wiki]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/reference/characters/humans/professor-oak.md
-[ashura-wiki]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/planning/saga-threads/ashura.md
+- [Professor Oak](../../kb/wiki/reference/characters/humans/professor-oak.md) — full Oak profile, team, timeline
+- [Ashura / Kitakami](../../kb/wiki/planning/saga-threads/ashura.md) — Kitakami lore and Amber's discovery thread

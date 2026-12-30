@@ -8,7 +8,7 @@ updated: 2026-07-17
 
 # \[Chapter 8\] Start of an Unpaid Side Quest
 
-"What's your name?" Mary---who'd introduced herself during our tense walk back to the gym with all the warmth of a Glaceon---asked.
+"What's your name?" Mary—who'd introduced herself during our tense walk back to the gym with all the warmth of a Glaceon—asked.
 
 The question hit harder than it should have. Technically, I still identified as my old college self, but I was technically inhabiting a clone of Amber Fuji. Although admitting all of that detail would definitely be hard to explain.
 
@@ -16,7 +16,7 @@ The question hit harder than it should have. Technically, I still identified as 
 
 Instead, she led me through the sprawling gym complex, revealing a whole new dimension of Pokemon training I'd never imagined. Indoor grass field battling rings stretched out in vast chambers, their floors marked with the scars of countless showdowns. In one room, a Victreebel demonstrated some kind of high-speed vine technique to a group of students. In another, a trainer and her Tangrowth were locked in an intense sparring match that involved more strategic retreating than actual attacking. Even after watching battles in the park, each new sight showed me just how much more there was to learn about real Pokemon training.
 
-But she wasn't here to give me a tour of the gym. She steered us away from its grand training halls and into its darker arteries---maintenance corridors and back passages where the polished presentation gave way. We passed a break room where a Bellsprout was delicately operating a coffee maker, then a storage area that smelled strongly of fertilizer. Finally, she stopped at a door that looked like it had started life as a supply closet. A small plaque read "Security" in letters that seemed almost embarrassed about their placement.
+But she wasn't here to give me a tour of the gym. She steered us away from its grand training halls and into its darker arteries—maintenance corridors and back passages where the polished presentation gave way. We passed a break room where a Bellsprout was delicately operating a coffee maker, then a storage area that smelled strongly of fertilizer. Finally, she stopped at a door that looked like it had started life as a supply closet. A small plaque read "Security" in letters that seemed almost embarrassed about their placement.
 
 She ushered me into what could barely be called a security office-more like a converted storage room. A few screens showed key areas of the gym complex, including the greenhouse where I'd been caught earlier. A Tangela stood at the main console, its vines deftly tapping buttons and swiping through different camera feeds. In the corner, a drowsy-looking girl with messy brown hair jolted upright at our entrance, her glasses slightly askew as she hastily smoothed her rumpled uniform.
 
@@ -90,7 +90,7 @@ I tried not to stare too obviously as she turned her attention to Mary's report,
 
 "Then we need to know where to look." Erika's casual tone sharpened. "The spores from Oddish are known to be a key ingredient in HP UP formula. Someone might have stolen it to try and reverse engineer our recipe."
 
-Kayla frowned, pushing her glasses up. "But... that's not the Pokemon we use for HP UP production anymore. That Oddish can't even---"
+Kayla frowned, pushing her glasses up. "But... that's not the Pokemon we use for HP UP production anymore. That Oddish can't even—"
 
 She caught herself mid-sentence, face flushing as she registered what she'd nearly revealed. Erika's smile remained perfectly in place, but her eyes had gone sharp as razors as she glanced briefly at me. The silence stretched just a beat too long before she spoke.
 

@@ -10,9 +10,9 @@ updated: 2026-08-07
 
 Earlier that morning, I had woken in the little yellow guest room to Pidgey calls and the clink of plates downstairs.
 
-I found clothes laid out on a chair---borrowed from Ash, a simple T-shirt and shorts. They smelled faintly of laundry detergent. I was finally rid of that frilly dress.
+I found clothes laid out on a chair—borrowed from Ash, a simple T-shirt and shorts. They smelled faintly of laundry detergent. I was finally rid of that frilly dress.
 
-Downstairs, the kitchen smelled of maple syrup. Stephen stood at the stove, flipping pancakes while Ash set the table, occasionally shooting me curious glances. Under the table, Poliwag sat with its bowl of mixed berries---Oran, Pecha, and what looked like Sitrus---alternating between delicately picking at its breakfast and hopefully watching for dropped pancake bits.
+Downstairs, the kitchen smelled of maple syrup. Stephen stood at the stove, flipping pancakes while Ash set the table, occasionally shooting me curious glances. Under the table, Poliwag sat with its bowl of mixed berries—Oran, Pecha, and what looked like Sitrus—alternating between delicately picking at its breakfast and hopefully watching for dropped pancake bits.
 
 "Morning," Stephen said without turning. "Sleep okay?"
 
@@ -24,7 +24,7 @@ Stephen turned from the stove, spatula in hand, and slid the first perfectly gol
 
 Stephen raised an eyebrow. "We have a guest, Ash."
 
-"But---" Ash started, then caught his father's look and slumped in his chair. "Fine," he muttered, shooting me a quick, suspicious glance.
+"But—" Ash started, then caught his father's look and slumped in his chair. "Fine," he muttered, shooting me a quick, suspicious glance.
 
 "Yours is coming right up, bud," Stephen said, pouring more batter into the pan. "And this one's bigger."
 
@@ -54,7 +54,7 @@ Stephen slid a stack of three perfectly golden pancakes onto Ash's plate. "Here 
 
 Ash immediately grabbed the syrup bottle, tilting it with wild abandon. The sweet liquid splashed and pooled haphazardly, some hitting the pancakes, some creating sticky puddles on the plate, and a few drops landing on the table. From below, Poliwag's excited "Poli!" suggested at least a few drops had made it to the floor.
 
-"Whoa, easy there," Stephen said, reaching for the bottle. "That's way too---"
+"Whoa, easy there," Stephen said, reaching for the bottle. "That's way too—"
 
 "But she used even more!" Ash protested, jerking his chin toward me while maintaining his death grip on the syrup.
 
@@ -70,7 +70,7 @@ Ash nodded solemnly, then dug in with syrup dripping from his fork.
 
 We finished our pancakes in companionable silence, interrupted only by Ash's occasional appreciative "Mmm!" and the clinking of forks against plates. As Stephen collected our empty dishes, he glanced at the clock on the wall.
 
-"Almost time for school, Ash. Go grab your backpack---we leave in five minutes."
+"Almost time for school, Ash. Go grab your backpack—we leave in five minutes."
 
 "Okay!" Ash bolted up the stairs with thundering footsteps that seemed excessive for someone so small. Poliwag waddled after him with the same excitement.
 
@@ -96,7 +96,7 @@ Stephen glanced at Electabuzz. The electric-type bumped his fists together, spar
 
 "Buzz Electabuzz!" Electabuzz gave a loud battle cry.
 
-Stephen's grip tightened on the chair. "Yeah. That. Electabuzz wouldn't let him near you." He paused, studying my face. "Unless you wanted to stay---"
+Stephen's grip tightened on the chair. "Yeah. That. Electabuzz wouldn't let him near you." He paused, studying my face. "Unless you wanted to stay—"
 
 I shook my head. "No, not with Dr. Fuji."
 
@@ -104,7 +104,7 @@ The words came easily, until I remembered that leaving Dr. Fuji also meant leavi
 
 Stephen nodded.
 
-"I'll be fine," I said, glancing at Electabuzz with a smile. "We can bond---" Electabuzz snorted at the word, and I dropped a quiet "probably."
+"I'll be fine," I said, glancing at Electabuzz with a smile. "We can bond—" Electabuzz snorted at the word, and I dropped a quiet "probably."
 
 Stephen chuckled and ruffled my hair. "Don't take it personally. Buzz here isn't exactly the nurturing type."
 
@@ -112,7 +112,7 @@ Electabuzz grunted and crossed his arms.
 
 Thundering footsteps answered as Ash careened down the stairs, backpack bouncing wildly against his shoulders while Poliwag trailed after him. He skidded to a stop at the bottom, eyes widening at the sight of Electabuzz.
 
-"Whoa! Dad, is Buzz staying home today? Can I stay too? Please? I want to train---"
+"Whoa! Dad, is Buzz staying home today? Can I stay too? Please? I want to train—"
 
 "School, Ash," Stephen said firmly, guiding him toward the door.
 
@@ -144,7 +144,7 @@ I soon gave up and began to explore the house. Electabuzz followed me wherever I
 
 Crayon drawings covered the fridge: wobbly Weedle, Oddish, Rattata, Butterfree, and Caterpie. Newer pages proudly featured a round blue Poliwag. Near the kitchen doorway, pencil marks tracked Ash's height through the years, each line dated in either a neat or messy script.
 
-I wandered upstairs and paused at Ash's room. Curiosity beat manners---this was THE Ash Ketchum's house, after all.
+I wandered upstairs and paused at Ash's room. Curiosity beat manners—this was THE Ash Ketchum's house, after all.
 
 His room was exactly what you'd expect of a kid: clothes scattered everywhere, half-read Pokemon magazines sprawled open on the floor. I didn't linger long, just enough to spot a well-worn guidebook to Kanto Pokemon buried under some laundry.
 
@@ -192,7 +192,7 @@ Delia appeared in the doorway moments later. Her gaze passed over me and she sto
 
 On screen, the Blastoise executed a perfect counter-blast, sending its opponent skidding across the arena. The crowd roared.
 
-"Yeah, it's---" I started, but Delia cleared her throat.
+"Yeah, it's—" I started, but Delia cleared her throat.
 
 "Ash," she said, her voice firm but not harsh. "You can watch the match later. Homework first."
 
@@ -208,9 +208,9 @@ Ash slumped dramatically against the couch cushions. "Fine," he grumbled, but ma
 
 Delia glanced at the TV, then at her son, keeping me at the edge of her vision. "Maybe you could try to do your homework during the commercials."
 
-Ash's face lit up. "Really? Yes!" He bounded back to the couch, nearly tripping over his own backpack in his rush. "Did you see that counter just now? The way Blastoise---" He paused mid-gesture, suddenly self-conscious. "Um, do you like Pokemon battles?"
+Ash's face lit up. "Really? Yes!" He bounded back to the couch, nearly tripping over his own backpack in his rush. "Did you see that counter just now? The way Blastoise—" He paused mid-gesture, suddenly self-conscious. "Um, do you like Pokemon battles?"
 
-"Do I like Pokemon battles?" I grinned and settled deeper into the couch. "Of course I do! My entire life I've---"
+"Do I like Pokemon battles?" I grinned and settled deeper into the couch. "Of course I do! My entire life I've—"
 
 "Right?" Ash's face lit up even more. "Did you see that Hydro Cannon earlier?"
 
@@ -220,19 +220,19 @@ Ash's face lit up. "Really? Yes!" He bounded back to the couch, nearly tripping 
 
 "Fifteen times seven..." Ash muttered, scribbling confidently. A very wrong '3' appeared on the page.
 
-"That's not---" Delia and I started at the same time. We both stopped.
+"That's not—" Delia and I started at the same time. We both stopped.
 
 Delia stood in the doorway. She met my eyes, nodded once, and stepped back. "Go ahead," she said softly.
 
-"Okay, let's try this step by step," I said, turning toward Ash. "First rule---always start with the ones..."
+"Okay, let's try this step by step," I said, turning toward Ash. "First rule—always start with the ones..."
 
 Getting through even the first problem was taking several commercial breaks. Every time a Pokemon appeared on screen, Ash's pencil froze mid-calculation.
 
-"So seven times five is---"
+"So seven times five is—"
 
-"OH WATCH THIS!" Ash pointed frantically at the TV. "See how Blastoise's cannons are angled? That means---"
+"OH WATCH THIS!" Ash pointed frantically at the TV. "See how Blastoise's cannons are angled? That means—"
 
-"Rapid Spin!" the trainer---Clair?---shouted as Blastoise tucked itself into its shell and whirled into motion. The massive turtle Pokemon became a blur of brown and blue, its rotation thundering across the arena as it kicked up clouds of dirt.
+"Rapid Spin!" the trainer—Clair?—shouted as Blastoise tucked itself into its shell and whirled into motion. The massive turtle Pokemon became a blur of brown and blue, its rotation thundering across the arena as it kicked up clouds of dirt.
 
 "Swift! Break its rotation!" The opposing trainer called. His Skarmory's wings flashed as it launched a barrage of star-shaped energy.
 
@@ -242,7 +242,7 @@ As the dust settled, the camera panned across the battlefield. Skarmory landed w
 
 Then, they cut to the announcer. "And Clair returns her Blastoise! What will be her next Pokemon? Find out after a quick word from our sponsors."
 
-"15 times 7," I read aloud, looking at his half-completed attempt. The "3" sat alone, abandoned mid-calculation. I tapped the page. The commercials wouldn't last long. "Okay, the first rule---always start with the ones. 7 times 5 is...?"
+"15 times 7," I read aloud, looking at his half-completed attempt. The "3" sat alone, abandoned mid-calculation. I tapped the page. The commercials wouldn't last long. "Okay, the first rule—always start with the ones. 7 times 5 is...?"
 
 "35!" Ash was practically bouncing in his seat, pencil already scribbling in the 5 after the 3 and trying to move onto the next problem.
 
@@ -254,7 +254,7 @@ Then, they cut to the announcer. "And Clair returns her Blastoise! What will be 
 
 Before Ash could answer, both our heads snapped up to the TV screen just as a Dragonair materialized in a flash of red light, its blue scales gleaming under the arena lights.
 
-Skarmory launched into the air with a metallic screech, unleashing Air Slash after Air Slash. But Dragonair simply waited, dodging and weaving through the air. When Skarmory finally overextended, Dragonair struck---one precise Ice Beam that caught its opponent's wing mid-flap, freezing it solid.
+Skarmory launched into the air with a metallic screech, unleashing Air Slash after Air Slash. But Dragonair simply waited, dodging and weaving through the air. When Skarmory finally overextended, Dragonair struck—one precise Ice Beam that caught its opponent's wing mid-flap, freezing it solid.
 
 "AND THAT'S ROUND THREE!" The announcer's voice rose over the crowd's cheers as Skarmory collapsed into the ground with swirls in its eyes. "We'll be right back after these messages from our sponsors!"
 
@@ -272,19 +272,19 @@ Ash nodded slowly, erasing the '3' and putting it above the '1'. He looked back 
 
 "Ten!" Ash answered, practically bouncing in his seat as he wrote down the 0, carried the 1, then checked for approval.
 
-A contest battle promo flashed across the screen. "Now we can just write that 1 down. It's like a battle strategy---you don't throw everything at once. You position your moves carefully," I said, gesturing at the carried numbers, "saving some power for when you need it most."
+A contest battle promo flashed across the screen. "Now we can just write that 1 down. It's like a battle strategy—you don't throw everything at once. You position your moves carefully," I said, gesturing at the carried numbers, "saving some power for when you need it most."
 
 Ash's eyes lit up as he carried back down the '1' into the final answer. "So carrying numbers is like... storing up energy for a big move?"
 
-"Exactly!" I grinned, caught up in his enthusiasm. "Each step builds up to---"
+"Exactly!" I grinned, caught up in his enthusiasm. "Each step builds up to—"
 
-The TV cut through our moment: "---and with that Ice Beam, Clair has knocked out 2 of Nolan's Pokemon! What will be Nolan's last!"
+The TV cut through our moment: "—and with that Ice Beam, Clair has knocked out 2 of Nolan's Pokemon! What will be Nolan's last!"
 
-"---build to the final answer to win the problem!" I said, but Ash was already watching the battle.
+"—build to the final answer to win the problem!" I said, but Ash was already watching the battle.
 
 His pencil hovered above the next math question as Nolan's final Pokeball burst open. A Hitmonchan materialized, already bouncing on its feet in a fighting stance.
 
-We spent the next few hours like that---Ash scribbling during commercials and forgetting the worksheet whenever a match resumed. His arithmetic was getting neater, though, more methodical. Whether any of this would stick once the TV was off... Well... that was a different equation entirely.
+We spent the next few hours like that—Ash scribbling during commercials and forgetting the worksheet whenever a match resumed. His arithmetic was getting neater, though, more methodical. Whether any of this would stick once the TV was off... Well... that was a different equation entirely.
 
 Sometimes I caught glimpses of Delia in the doorway, watching. She lingered longest when I corrected Ash's work. Once, when I looked up, she tried to smile back.
 
@@ -310,7 +310,7 @@ Delia sighed, setting down her barely-touched fork. "After dinner, then. And no 
 
 "Sure, I can help Ash," I said quickly.
 
-"I don't need help from a g---" Ash started to protest, then caught himself, looking between his mother and me. His shoulders slumped. "Fine. But can we at least work in the living room?"
+"I don't need help from a g—" Ash started to protest, then caught himself, looking between his mother and me. His shoulders slumped. "Fine. But can we at least work in the living room?"
 
 "How was school today?" Delia asked, her eyes drifting to the clock again. 7:02. "Did Ms. Martinez like your science project?"
 
@@ -342,7 +342,7 @@ Ash sprawled across the couch, flipping through channels while Electabuzz watche
 
 Suddenly, headlights filtered through the window, casting long shadows across the living room walls. Electabuzz's growl started low, barely audible, but I felt it in my chest. I switched off the TV mid-battle commentary.
 
-"Hey---" Ash started to protest, but then he saw Electabuzz's stance---muscles coiled, electricity crackling between its antennae.
+"Hey—" Ash started to protest, but then he saw Electabuzz's stance—muscles coiled, electricity crackling between its antennae.
 
 The car engine cut off. Footsteps crunched on gravel, slow and deliberate.
 
@@ -354,7 +354,7 @@ More knocking, harder now. "Please, darling. Don't you remember? Your favorite f
 
 After a pause, the footsteps retreated. I let out the breath I'd been holding.
 
-Then---
+Then—
 
 The night lit up red. The door exploded inward in a burst of flames and splinters, framing Dr. Fuji in the doorway.
 

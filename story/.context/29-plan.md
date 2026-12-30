@@ -25,7 +25,7 @@ crisis allies into companions who voluntarily take on problems together.
 
 - Heracross is eager, combative, and confident enough to charge opponents stronger than it.
 - It is physically weak relative to its species: it gets overpowered, gets back up, and charges again. Its flaw is stubbornness and self-measurement, never cowardice (distinct from Caterpie).
-- Its real talent --- ranged precision (*Bullet Seed*) --- is discovered afterward rather than on first sight.
+- Its real talent — ranged precision (*Bullet Seed*) — is discovered afterward rather than on first sight.
 - Amber's eventual capture is a conventional conscious-battle capture rather
   than a Caterpie-style peaceful choice or Teddiursa-style custody promise.
 - Fighting offense makes Heracross relevant to the coming Pewter challenge,

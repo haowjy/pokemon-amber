@@ -108,7 +108,7 @@ Comeback after the four-year timeskip and the publication hiatus. Plant the road
 
 - Amber is a loner. No classmates or peers on-page. Reid and Nora are deferred to a later episode that uses them, including any "Amber doesn't remember them" comedy.
 - No Ditto object-copy. Scarf posture is not a transform.
-- Oak is a tough, restrained "strong old man" --- warm and dry with Amber, never complaining. His trust shows through gifts and access, not speeches about standards.
+- Oak is a tough, restrained "strong old man" — warm and dry with Amber, never complaining. His trust shows through gifts and access, not speeches about standards.
 - No trauma-resolution, no guilt confession, no orphanage/legal-limbo plot.
 - Delia's affection is maternal; Amber's response is honest, not corrective.
 
@@ -131,12 +131,7 @@ Comeback after the four-year timeskip and the publication hiatus. Plant the road
 - [Chapter 21 plan](21-plan.md) — Route 1 Kyle/Rocket/Mew encounter
 - [Chapter 22 plan](22-plan.md) — Viridian passage
 - [Chapter 23 plan](23-plan.md) — Route 2, Alonso, and Teddiursa
-- [Arc 0 handoff][arc0-handoff]
-- [Licensing][licensing]
-- [Professor Oak][oak]
-- [Amber][amber-mc]
-
-[arc0-handoff]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/planning/arcs/00-perfect-family/handoff.md
-[licensing]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/reference/world/systems/trainers/licensing.md
-[oak]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/reference/characters/humans/professor-oak.md
-[amber-mc]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/reference/characters/humans/amber-mc.md
+- [Arc 0 handoff](../../kb/wiki/planning/arcs/00-perfect-family/handoff.md)
+- [Licensing](../../kb/wiki/reference/world/systems/trainers/licensing.md)
+- [Professor Oak](../../kb/wiki/reference/characters/humans/professor-oak.md)
+- [Amber](../../kb/wiki/reference/characters/humans/amber-mc.md)

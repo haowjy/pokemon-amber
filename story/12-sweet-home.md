@@ -10,7 +10,7 @@ updated: 2026-07-29
 
 As the sound of tires faded, Ash's father gently rested a hand on my shoulder and guided me into the house. A worn lab coat hung by the door. The house smelled of curry and clean laundry.
 
-A display case mounted above the fireplace caught my eye: eight badges gleaming under glass, arranged with care. Below them, Ash had spread cards---Pokemon cards?---across the coffee table in a matching pattern, Poliwag waddling between the neat rows with surprising care.
+A display case mounted above the fireplace caught my eye: eight badges gleaming under glass, arranged with care. Below them, Ash had spread cards—Pokemon cards?—across the coffee table in a matching pattern, Poliwag waddling between the neat rows with surprising care.
 
 "Sit," Ash's father said from the kitchen doorway. "I'm Stephen, by the way. Are you hungry? We have leftover curry."
 
@@ -24,7 +24,7 @@ My first instinct was to refuse politely. My stomach growled before I could. The
 
 Stephen chuckled as he heard my stomach growl.
 
-Without waiting for a proper response, he pulled two containers from the fridge---curry in one, neatly packed rice in the other. As he leaned in, a Pokeball swung free from his shirt collar, hanging from a worn chain around his neck.
+Without waiting for a proper response, he pulled two containers from the fridge—curry in one, neatly packed rice in the other. As he leaned in, a Pokeball swung free from his shirt collar, hanging from a worn chain around his neck.
 
 As he assembled the plate, the smell of rich spices filled the kitchen.
 
@@ -54,7 +54,7 @@ When I finished, Stephen dried his hands and reached into a high cabinet. "Here,
 
 "Hey!" A young voice made me jump. Ash stood in the kitchen doorway, Poliwag peering around his legs. "That's not fair! Mom said I couldn't have any cookies tonight! Why does she get them?"
 
-"Ash," Stephen started, but Ash was already moving closer. "That's because you and Poliwag tracked mud into... let her---"
+"Ash," Stephen started, but Ash was already moving closer. "That's because you and Poliwag tracked mud into... let her—"
 
 "Who are you anyway?" Ash demanded, turning to me. "Why're you eating our cookies?"
 
@@ -74,7 +74,7 @@ I looked away from him, out through the window. Delia was still at work, her sha
 
 "She's had a long day, Ash," Stephen said. "Why don't you tell her about that new move you've been teaching Poliwag instead?"
 
-"Oh man, you should see what Poliwag can do! We've been practicing Water Gun for weeks! Well, mostly inside 'cause of the rain, which is why we're in trouble, but---" Ash bounced up from his chair. "Can I show her, Dad? Please? Just a tiny demonstration?"
+"Oh man, you should see what Poliwag can do! We've been practicing Water Gun for weeks! Well, mostly inside 'cause of the rain, which is why we're in trouble, but—" Ash bounced up from his chair. "Can I show her, Dad? Please? Just a tiny demonstration?"
 
 "Outside only," Stephen said firmly, though I caught the hint of a smile. "And aim away from your mother's flowers."
 
@@ -98,7 +98,7 @@ Poliwag was already bouncing forward, too excited to wait for actual commands. T
 
 I wiped water off my face, still laughing. "How long have you been training together?"
 
-"Three whole months!" He dropped beside Poliwag and scratched under its chin. "Since the river incident. Poliwag tried to save me, and Dad caught him after." He grinned through the entire account of his own near-disaster. "Now we train here where it's safe. Plus, Dad says it's good practice---Poliwag's gonna be my official starter once I'm old enough!"
+"Three whole months!" He dropped beside Poliwag and scratched under its chin. "Since the river incident. Poliwag tried to save me, and Dad caught him after." He grinned through the entire account of his own near-disaster. "Now we train here where it's safe. Plus, Dad says it's good practice—Poliwag's gonna be my official starter once I'm old enough!"
 
 "I'm gonna be the greatest Pokemon Master ever!" Ash declared between Water Gun attempts, fist pumped toward the orange sky. "Once I'm old enough, me and Poliwag will travel everywhere and I'll catch 'em all!"
 
@@ -138,7 +138,7 @@ Stephen finished with the plate and dried his hands on a dishtowel. He turned to
 
 Above us, Ash belted out what sounded like the Pokemon theme song, completely off-key and completely happy. Through the window, Delia's shadow moved across the garden one last time.
 
-"Delia told me some things," Stephen continued when I didn't answer. "About how Amber---her previous daughter---died. About how Dr. Fuji became... obsessed." He leaned against the counter and studied the worn linoleum. "I never thought he'd actually come back. Not like this... not with a... you." He looked at me, then away.
+"Delia told me some things," Stephen continued when I didn't answer. "About how Amber—her previous daughter—died. About how Dr. Fuji became... obsessed." He leaned against the counter and studied the worn linoleum. "I never thought he'd actually come back. Not like this... not with a... you." He looked at me, then away.
 
 I traced a scratch through the table's surface. How could I explain that bringing back Amber hadn't been enough? Every detail of my existence still had to match the memory he carried.
 
@@ -146,13 +146,13 @@ I traced a scratch through the table's surface. How could I explain that bringin
 
 I stared at the scratch on the table, my finger stopped at a corner in its path.
 
-A couple weeks ago, in my dorm room, I would've just said time---more time to play Pokemon games.
+A couple weeks ago, in my dorm room, I would've just said time—more time to play Pokemon games.
 
 "I don't know," I muttered.
 
 Stephen nodded. Above us, Ash's muffled voice switched from singing to a passionate discussion with Poliwag about proper towel usage.
 
-He pushed away from the counter. "You'll stay in the guest room tonight. It's small, but..." He opened a cabinet. "And since Ash isn't here to claim his share---want another cookie?"
+He pushed away from the counter. "You'll stay in the guest room tonight. It's small, but..." He opened a cabinet. "And since Ash isn't here to claim his share—want another cookie?"
 
 I nodded. I really wanted another cookie.
 

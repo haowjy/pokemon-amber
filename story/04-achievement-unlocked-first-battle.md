@@ -12,13 +12,13 @@ I found myself at the edge of a sprawling park, staring at a wooden sign that po
 
 The gardens spread out before us, though they looked more like a public park than an actual garden. A patchwork of dirt and grass stretched across the grounds.
 
-A battle between two young trainers caught my attention---a Doduo facing off against a Bellsprout on worn dirt. The Doduo actually had a clear advantage whenever it attacked---its attacks super effective when they connected---but its heads seemed more interested in arguing with each other than listening to commands.
+A battle between two young trainers caught my attention—a Doduo facing off against a Bellsprout on worn dirt. The Doduo actually had a clear advantage whenever it attacked—its attacks super effective when they connected—but its heads seemed more interested in arguing with each other than listening to commands.
 
 Its trainer shouted "Focus!" which, ironically, only made both heads turn to stare at him instead of dodging the incoming Vine Whip.
 
 The Doduo's trainer seemed just about ready to tear his own hair out.
 
-I settled against a tree trunk, oddly captivated. Ditto's weight shifted, stretching slightly as if also trying to get a better view. The battle meandered on, punctuated by moments of accidental competence---the Doduo managed a super effective peck, ending the battle and knocking out the Bellsprout.
+I settled against a tree trunk, oddly captivated. Ditto's weight shifted, stretching slightly as if also trying to get a better view. The battle meandered on, punctuated by moments of accidental competence—the Doduo managed a super effective peck, ending the battle and knocking out the Bellsprout.
 
 The boy punched the air in victory while his opponent trudged over, counting out crumpled bills with the particular slowness of someone hoping the money might multiply if they took long enough.
 
@@ -26,13 +26,13 @@ I stood and found myself drifting between battles after that, unable to just gla
 
 A Pidgey and Spearow whose battle climbed into the air. Two trainers coached their Pokemon through a practice match, stopping occasionally to discuss technique. An intense face-off between a Muk and a Poliwhirl that drew a small crowd.
 
-The sun climbed higher and then began to fall. My stomach growled so we briefly stopped for lunch. Ditto stayed quiet through it all, but I felt its subtle reactions---a slight tightening when attacks came too close, a gentle relaxation during the lulls between matches.
+The sun climbed higher and then began to fall. My stomach growled so we briefly stopped for lunch. Ditto stayed quiet through it all, but I felt its subtle reactions—a slight tightening when attacks came too close, a gentle relaxation during the lulls between matches.
 
 "Looking for a battle?"
 
 The voice pulled me out of my battle-watching trance. A boy who couldn't have been more than ten years old stood before me, all elbows and knees and boundless confidence. His blue cap sat crooked on his head, and a Pokeball bounced between my hands with the kind of nervous energy that suggested he hadn't quite mastered the casual spinning trick he was attempting.
 
-"Of course!" The words burst out the moment we locked eyes. It felt natural, automatic---like muscle memory from a thousand battles fought through pixels and button presses.
+"Of course!" The words burst out the moment we locked eyes. It felt natural, automatic—like muscle memory from a thousand battles fought through pixels and button presses.
 
 Ditto perked up at my enthusiasm, already sliding down from my neck. Before I could second-guess myself, it had pooled on the ground, bouncing slightly with an eagerness that made me wonder if it had been hoping for this.
 
@@ -42,9 +42,9 @@ I frowned as I instinctively reached for pockets where I would have had some cha
 
 The boy's smile turned sharp at my hesitation. "Unless you're scaaaared?" He drew out the last word like stretching taffy, sweet with mockery.
 
-Fifteen years of Pokemon experience bristled at his tone. I'd bred perfect IVs, chained shinies, climbed to Master rank---and now a tiny kid... well, technically I was about the same age as him now, but that wasn't the point. I looked down at Ditto, who met my gaze with unwavering confidence.
+Fifteen years of Pokemon experience bristled at his tone. I'd bred perfect IVs, chained shinies, climbed to Master rank—and now a tiny kid... well, technically I was about the same age as him now, but that wasn't the point. I looked down at Ditto, who met my gaze with unwavering confidence.
 
-This wasn't a game. I had no idea if Ditto's transformations worked the same way---if most stats and moves were copied. But, looking at its eager wobble, I felt something settle in my chest. No way this kid had anything good right? And besides, Dr. Fuji left Ditto to guard me, his precious Ambertwo. Maybe I was missing something with Ditto.
+This wasn't a game. I had no idea if Ditto's transformations worked the same way—if most stats and moves were copied. But, looking at its eager wobble, I felt something settle in my chest. No way this kid had anything good right? And besides, Dr. Fuji left Ditto to guard me, his precious Ambertwo. Maybe I was missing something with Ditto.
 
 'Besides, I've been playing Pokemon for longer than you've been alive' I thought, a familiar competitive spark igniting. 'There's no way I can lose to a brat like you.'
 
@@ -62,7 +62,7 @@ Ditto bounced beside me, still in its pink blob form, already focused on the opp
 
 Joey's grin widened. Without warning, he thrust his arm forward. "Go! Rattata! Tackle!"
 
-"What the-Hey! When did we start?" I shouted, watching Ditto barely slide to the side as Rattata barreled past. My heart hammered against my ribs---not from fear, but from indignation. No countdown, no proper start, just straight into attacks.
+"What the-Hey! When did we start?" I shouted, watching Ditto barely slide to the side as Rattata barreled past. My heart hammered against my ribs—not from fear, but from indignation. No countdown, no proper start, just straight into attacks.
 
 Joey's grin turned smug. "You said you were ready, didn't you? Rattata! Keep going! Keep up the pressure!"
 
@@ -82,7 +82,7 @@ And then-like that moment when you finally explain something the right way to so
 
 Joey's mouth fell open, his previous bravado vanishing in an instant. "What the-What did-?" The words tumbled out in a shocked stutter. Even his Rattata took a step back, whiskers twitching in confusion.
 
-I caught fragments of whispers from our impromptu audience: "Did you see" "What kind of---" "I think I read about it in---"
+I caught fragments of whispers from our impromptu audience: "Did you see" "What kind of—" "I think I read about it in—"
 
 I paused, the sudden attention prickling against my skin. A half-remembered theory floated through my mind-something about Ditto being failed clones of Mew-and I had to physically stop myself from slapping my forehead. Here I was, Clone-Amber, technically-daughter of the man who created Mewtwo, casually revealing what might be another of his classified experiments in a public park. If there was a guidebook for "How to Not Draw Attention to Your Secret Identity," I was probably breaking every chapter.
 
@@ -114,7 +114,7 @@ His Rattata launched into a frenzy of attacks, each wilder than the last. But Di
 
 I watched the rhythm of their desperation, waiting. One particularly aggressive tackle left Joey's Rattata off-balance, its tail swinging wide to compensate. "Now, Ditto! Quick Attack!"
 
-The counter was devastating in its simplicity---a clean strike that sent Joey's Rattata tumbling across the grass. When it struggled up, its legs trembled with exhaustion.
+The counter was devastating in its simplicity—a clean strike that sent Joey's Rattata tumbling across the grass. When it struggled up, its legs trembled with exhaustion.
 
 "Come on!" Joey's voice cracked. "You can't lose to some-some weird copy!"
 
@@ -132,7 +132,7 @@ But Joey surprised me. He took a deep breath, squared his shoulders, and stepped
 
 "Fair's fair," he mumbled, gaze fixed somewhere around my left shoulder. "You won."
 
-I stared at the coins, my earlier triumph mixing with an unexpected twinge of guilt. This wasn't some NPC handing over programmed currency---this was probably the kid's entire allowance. But... I was broke too.
+I stared at the coins, my earlier triumph mixing with an unexpected twinge of guilt. This wasn't some NPC handing over programmed currency—this was probably the kid's entire allowance. But... I was broke too.
 
 "Thanks," I said quietly, accepting the money. "It was a good battle." The words felt a bit inadequate, but they were true enough.
 

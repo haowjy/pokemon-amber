@@ -34,7 +34,7 @@ Dr. Fuji pulled me toward the platforms without loosening his grip. "Looks like 
 
 He pushed me into the harness and fastened each buckle himself. The liftoff ripped the air from my lungs and left my stomach far below.
 
-I'd always imagined this---skimming through clouds, marveling at the bird's-eye view of the world below. Now that I could actually look down, I kept my eyes on the harness instead.
+I'd always imagined this—skimming through clouds, marveling at the bird's-eye view of the world below. Now that I could actually look down, I kept my eyes on the harness instead.
 
 After we landed, Dr. Fuji hustled me through Viridian's winding streets, backtracking twice with a muttered curse. Then he veered into a narrow alley and stopped at a car lot.
 
@@ -66,13 +66,13 @@ Why Pallet Town? Was this the game timeline? The anime? The manga? Did Ash exist
 
 The town emerged gradually: scattered farms, clusters of houses, then a small collection of homes wrapped around the base of Oak's hill.
 
-We turned onto a narrow lane lined with neat gardens. A woman worked among the flower beds, and for a moment I didn't recognize her. But her auburn hair, pink dress, and dirt-stained apron, along with being in Pallet Town---this was obviously Delia Ketchum.
+We turned onto a narrow lane lined with neat gardens. A woman worked among the flower beds, and for a moment I didn't recognize her. But her auburn hair, pink dress, and dirt-stained apron, along with being in Pallet Town—this was obviously Delia Ketchum.
 
 The car's brakes squealed. Dr. Fuji was out first, and by the time he came around to my door he had the flowers and the bottle wedged under one arm. The hand that closed on my wrist was looser than it had been all day. Gravel crunched under my feet as I stumbled after him, the paper crackling against his coat with every step.
 
-In the yard, a dark-haired boy played with a Poliwag, his laughter carrying in the evening air. I froze---I knew that face from countless episodes, but seeing Ash Ketchum as a young child felt wrong.
+In the yard, a dark-haired boy played with a Poliwag, his laughter carrying in the evening air. I froze—I knew that face from countless episodes, but seeing Ash Ketchum as a young child felt wrong.
 
-Or... was this Red? The Poliwag made me doubt everything I thought I knew. The manga version had a Poliwag, didn't he? But that was definitely Delia in the garden, so this had to be Ash. Unless this was some weird timeline where---
+Or... was this Red? The Poliwag made me doubt everything I thought I knew. The manga version had a Poliwag, didn't he? But that was definitely Delia in the garden, so this had to be Ash. Unless this was some weird timeline where—
 
 A twig snapped under Dr. Fuji's shoe. The woman turned, brushing hair from her face with soil-stained fingers. Her expression was curious until she saw him. Then the trowel stopped in her hand.
 
@@ -82,15 +82,15 @@ Soil spilled from the trowel in Delia's grip. She knew him. But in all my hours 
 
 Even the boy and his Poliwag had gone quiet.
 
-"I brought---" He pushed me forward like a prize specimen, the flowers coming up in his other hand, held out at the exact angle of a man arriving for dinner. "I brought her back. I did it, Delia. I brought our daughter back."
+"I brought—" He pushed me forward like a prize specimen, the flowers coming up in his other hand, held out at the exact angle of a man arriving for dinner. "I brought her back. I did it, Delia. I brought our daughter back."
 
 The trowel dropped among the flowers. Delia's face went still as she looked at me.
 
-"You actually did it," she whispered. "After all these years, you actually---"
+"You actually did it," she whispered. "After all these years, you actually—"
 
 The sound of running water cut off abruptly inside. A chair scraped against wood, followed by the bang of a screen door. A man burst onto the porch, sleeves rolled up and hands still dripping soap suds.
 
-The boy---Ash? Red?---turned toward the porch. "Dad! Come look at what Poliwag learned today!"
+The boy—Ash? Red?—turned toward the porch. "Dad! Come look at what Poliwag learned today!"
 
 His father's eyes never left us as he descended the worn wooden steps. Soap suds still clung to his arms.
 
@@ -98,7 +98,7 @@ Twenty years of anime episodes where he simply didn't exist, and here he was was
 
 Poliwag splashed in a puddle. "Ash, take Poliwag inside," Delia said.
 
-"But Mom---"
+"But Mom—"
 
 "Now, please."
 
@@ -106,19 +106,19 @@ He hesitated, then scooped up Poliwag and trudged toward the house, trailing wat
 
 "Who are you?" Ash's father moved to stand beside his wife, positioning himself between us and the house. Water dripped steadily from his rolled sleeves onto the freshly turned earth.
 
-Dr. Fuji's fingers dug deeper into my shoulder. "This doesn't concern you. You've played your part, offering comfort while I was away. But now I've succeeded. Our daughter---" He pushed me forward again. "---is back. We can be a proper family again. A brilliant family. Not this..." He gestured at the modest blue house and neat rows of flowers. "...pastoral mediocrity."
+Dr. Fuji's fingers dug deeper into my shoulder. "This doesn't concern you. You've played your part, offering comfort while I was away. But now I've succeeded. Our daughter—" He pushed me forward again. "—is back. We can be a proper family again. A brilliant family. Not this..." He gestured at the modest blue house and neat rows of flowers. "...pastoral mediocrity."
 
 I looked at Delia, trying to make sense of her earlier words. 'You actually did it.' Had Dr. Fuji told her he planned to clone their daughter, or had she worked it out when we appeared in her garden?
 
-"Pastoral mediocrity?" Her voice trembled. "While you were hiding in your lab trying to play god, I built something real. Something whole." She swept her arm toward the blue house, the garden beds, the wooden swing hanging from the old oak tree. "But you wouldn't understand that, would you? Some of us chose to live instead of---"
+"Pastoral mediocrity?" Her voice trembled. "While you were hiding in your lab trying to play god, I built something real. Something whole." She swept her arm toward the blue house, the garden beds, the wooden swing hanging from the old oak tree. "But you wouldn't understand that, would you? Some of us chose to live instead of—"
 
-"I brought her back!" Dr. Fuji's grip tightened until I had to bite back a wince. "She's alive, Delia. Our daughter is alive again. Look at her face, her eyes---it's her, it has to be her---"
+"I brought her back!" Dr. Fuji's grip tightened until I had to bite back a wince. "She's alive, Delia. Our daughter is alive again. Look at her face, her eyes—it's her, it has to be her—"
 
-"That's not---that's not Amber. Whatever you've done, whatever you've created..." Delia looked at me again. "Our daughter is gone, and this---" Her hand trembled as she gestured at me. "This is just another experiment. Another way to avoid facing what happened during the war---"
+"That's not—that's not Amber. Whatever you've done, whatever you've created..." Delia looked at me again. "Our daughter is gone, and this—" Her hand trembled as she gestured at me. "This is just another experiment. Another way to avoid facing what happened during the war—"
 
 For a moment, neither of them spoke. A breeze stirred the roses in Dr. Fuji's hand and carried the smell of dinner from the house.
 
-Dr. Fuji's fingers dug into my shoulder. "You don't understand. I did it. I did it! While you were here playing house with---" He shoved me toward Ash's father. "---with some *lab assistant*, I brought our daughter back! I did what everyone said was impossible! This is what I promised you, what you never believed I could---"
+Dr. Fuji's fingers dug into my shoulder. "You don't understand. I did it. I did it! While you were here playing house with—" He shoved me toward Ash's father. "—with some *lab assistant*, I brought our daughter back! I did what everyone said was impossible! This is what I promised you, what you never believed I could—"
 
 "Get off my property," Delia said. "Before I call Officer Jenny."
 
